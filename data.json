@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T13:49:20Z",
-  "checkedAt": "2026-11-28T13:49:20Z",
+  "generatedAt": "2026-11-28T21:29:34Z",
+  "checkedAt": "2026-11-28T21:29:34Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "z50slZk9Tyo",
-      "thumbnail": "https://i.ytimg.com/vi/z50slZk9Tyo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/z50slZk9Tyo?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=z50slZk9Tyo",
-      "videoTitle": "JTB 12H DU SAMEDI 28 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-28T11:49:20Z",
+      "videoId": "g4k0HGJLgGU",
+      "thumbnail": "https://i.ytimg.com/vi/g4k0HGJLgGU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/g4k0HGJLgGU?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=g4k0HGJLgGU",
+      "videoTitle": "20H BILINGUE DU SAMEDI 28 NOVEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-11-28T20:29:34Z",
       "episodeDate": "2026-11-28",
-      "durationSec": 858,
+      "durationSec": 1870,
       "parts": [
         {
-          "videoId": "z50slZk9Tyo",
-          "title": "JTB 12H DU SAMEDI 28 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 858,
-          "publishedAt": "2026-11-28T11:49:20Z"
+          "videoId": "g4k0HGJLgGU",
+          "title": "20H BILINGUE DU SAMEDI 28 NOVEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1870,
+          "publishedAt": "2026-11-28T20:29:34Z"
         }
       ]
     },
@@ -347,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "OXHd7dFjGGQ",
-      "thumbnail": "https://i.ytimg.com/vi/OXHd7dFjGGQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/OXHd7dFjGGQ?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=OXHd7dFjGGQ",
-      "videoTitle": "LE 20H DU 26 NOVEMBRE 2026",
-      "publishedAt": "2026-11-26T20:12:48Z",
-      "episodeDate": "2026-11-26",
-      "durationSec": 1987,
+      "videoId": "RBiB9tGvrzs",
+      "thumbnail": "https://i.ytimg.com/vi/RBiB9tGvrzs/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RBiB9tGvrzs?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=RBiB9tGvrzs",
+      "videoTitle": "LE 20H00 BILINGUE DU 28 NOVEMBRE 2026",
+      "publishedAt": "2026-11-28T20:29:34Z",
+      "episodeDate": "2026-11-28",
+      "durationSec": 2072,
       "parts": [
         {
-          "videoId": "OXHd7dFjGGQ",
-          "title": "LE 20H DU 26 NOVEMBRE 2026",
-          "durationSec": 1987,
-          "publishedAt": "2026-11-26T20:12:48Z"
+          "videoId": "RBiB9tGvrzs",
+          "title": "LE 20H00 BILINGUE DU 28 NOVEMBRE 2026",
+          "durationSec": 2072,
+          "publishedAt": "2026-11-28T20:29:34Z"
         }
       ]
     },
