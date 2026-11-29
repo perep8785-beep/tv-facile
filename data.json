@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T21:29:34Z",
-  "checkedAt": "2026-11-28T21:29:34Z",
+  "generatedAt": "2026-11-29T02:32:16Z",
+  "checkedAt": "2026-11-29T02:32:16Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -191,20 +191,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "aazVyi91GC4",
-      "thumbnail": "https://i.ytimg.com/vi/aazVyi91GC4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/aazVyi91GC4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=aazVyi91GC4",
-      "videoTitle": "ÉQUINOXE SOIR\"Législatives et Municipales 2027:Imbroglio autour des dépôts de candidatures à Elecam\"",
-      "publishedAt": "2026-11-27T04:52:14Z",
-      "episodeDate": "2026-11-27",
-      "durationSec": 3221,
+      "videoId": "FMFkutXDoC8",
+      "thumbnail": "https://i.ytimg.com/vi/FMFkutXDoC8/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/FMFkutXDoC8?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=FMFkutXDoC8",
+      "videoTitle": "ÉQUINOXE SOIR: Après le dépôt des candidatures,  Elecam à l'épreuve du tri.",
+      "publishedAt": "2026-11-28T02:32:16Z",
+      "episodeDate": "2026-11-28",
+      "durationSec": 3016,
       "parts": [
         {
-          "videoId": "aazVyi91GC4",
-          "title": "ÉQUINOXE SOIR\"Législatives et Municipales 2027:Imbroglio autour des dépôts de candidatures à Elecam\"",
-          "durationSec": 3221,
-          "publishedAt": "2026-11-27T04:52:14Z"
+          "videoId": "FMFkutXDoC8",
+          "title": "ÉQUINOXE SOIR: Après le dépôt des candidatures,  Elecam à l'épreuve du tri.",
+          "durationSec": 3016,
+          "publishedAt": "2026-11-28T02:32:16Z"
         }
       ]
     },
