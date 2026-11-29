@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T10:58:58Z",
-  "checkedAt": "2026-11-29T10:58:58Z",
+  "generatedAt": "2026-11-29T19:04:36Z",
+  "checkedAt": "2026-11-29T19:04:36Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -165,20 +165,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "52q0JIobU-8",
-      "thumbnail": "https://i.ytimg.com/vi/52q0JIobU-8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/52q0JIobU-8?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=52q0JIobU-8",
-      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 22 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-22T13:23:33Z",
-      "episodeDate": "2026-11-22",
-      "durationSec": 6924,
+      "videoId": "rUgBNo8xn2Y",
+      "thumbnail": "https://i.ytimg.com/vi/rUgBNo8xn2Y/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rUgBNo8xn2Y?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=rUgBNo8xn2Y",
+      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 29 NOVEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-11-29T13:04:36Z",
+      "episodeDate": "2026-11-29",
+      "durationSec": 6897,
       "parts": [
         {
-          "videoId": "52q0JIobU-8",
-          "title": "DROIT DE RÉPONSE DU DIMANCHE 22 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 6924,
-          "publishedAt": "2026-11-22T13:23:33Z"
+          "videoId": "rUgBNo8xn2Y",
+          "title": "DROIT DE RÉPONSE DU DIMANCHE 29 NOVEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 6897,
+          "publishedAt": "2026-11-29T13:04:36Z"
         }
       ]
     },
@@ -373,20 +373,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "ntxQTIjVtO4",
-      "thumbnail": "https://i.ytimg.com/vi/ntxQTIjVtO4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ntxQTIjVtO4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=ntxQTIjVtO4",
+      "videoId": "OKpYTfdFm_o",
+      "thumbnail": "https://i.ytimg.com/vi/OKpYTfdFm_o/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OKpYTfdFm_o?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=OKpYTfdFm_o",
       "videoTitle": "CLUB D'ÉLITES",
-      "publishedAt": "2026-11-22T13:23:33Z",
-      "episodeDate": "2026-11-22",
-      "durationSec": 11483,
+      "publishedAt": "2026-11-29T12:04:36Z",
+      "episodeDate": "2026-11-29",
+      "durationSec": 6231,
       "parts": [
         {
-          "videoId": "ntxQTIjVtO4",
+          "videoId": "OKpYTfdFm_o",
           "title": "CLUB D'ÉLITES",
-          "durationSec": 11483,
-          "publishedAt": "2026-11-22T13:23:33Z"
+          "durationSec": 6231,
+          "publishedAt": "2026-11-29T12:04:36Z"
         }
       ]
     }
