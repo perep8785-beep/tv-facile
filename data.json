@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-30T01:18:58Z",
-  "checkedAt": "2026-11-30T01:18:58Z",
+  "generatedAt": "2026-11-30T10:10:49Z",
+  "checkedAt": "2026-11-30T10:10:49Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "_tj8mhIfwgw",
-      "thumbnail": "https://i.ytimg.com/vi/_tj8mhIfwgw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/_tj8mhIfwgw?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=_tj8mhIfwgw",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU VENDREDI 27 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-27T10:01:44Z",
-      "episodeDate": "2026-11-27",
-      "durationSec": 3343,
+      "videoId": "SU_wn1NxYWM",
+      "thumbnail": "https://i.ytimg.com/vi/SU_wn1NxYWM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SU_wn1NxYWM?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=SU_wn1NxYWM",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-11-30T09:58:49Z",
+      "episodeDate": "2026-11-30",
+      "durationSec": 3318,
       "parts": [
         {
-          "videoId": "_tj8mhIfwgw",
-          "title": "10 12 LE ZÉNITH PART1 DU VENDREDI 27 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3343,
-          "publishedAt": "2026-11-27T10:01:44Z"
+          "videoId": "SU_wn1NxYWM",
+          "title": "10 12 LE ZÉNITH PART1 DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3318,
+          "publishedAt": "2026-11-30T09:58:49Z"
         }
       ]
     },
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "i_3e9zv15pc",
-      "thumbnail": "https://i.ytimg.com/vi/i_3e9zv15pc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/i_3e9zv15pc?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=i_3e9zv15pc",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU JEUDI 26 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-26T09:28:06Z",
-      "episodeDate": "2026-11-26",
-      "durationSec": 2118,
+      "videoId": "ExUqrvhIokI",
+      "thumbnail": "https://i.ytimg.com/vi/ExUqrvhIokI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ExUqrvhIokI?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=ExUqrvhIokI",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-11-30T09:10:49Z",
+      "episodeDate": "2026-11-30",
+      "durationSec": 2126,
       "parts": [
         {
-          "videoId": "i_3e9zv15pc",
-          "title": "LA REVUE DES GRANDES UNES DU JEUDI 26 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2118,
-          "publishedAt": "2026-11-26T09:28:06Z"
+          "videoId": "ExUqrvhIokI",
+          "title": "LA REVUE DES GRANDES UNES DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2126,
+          "publishedAt": "2026-11-30T09:10:49Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H BILINGUE DU 29 NOVEMBRE 2026",
       "publishedAt": "2026-11-29T20:18:58Z",
       "episodeDate": "2026-11-29",
-      "durationSec": 1945,
+      "durationSec": 1948,
       "parts": [
         {
           "videoId": "ptB3ASCxPtQ",
           "title": "LE 20H BILINGUE DU 29 NOVEMBRE 2026",
-          "durationSec": 1945,
+          "durationSec": 1948,
           "publishedAt": "2026-11-29T20:18:58Z"
         }
       ]
