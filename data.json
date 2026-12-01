@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-30T23:23:21Z",
-  "checkedAt": "2026-11-30T23:23:21Z",
+  "generatedAt": "2026-12-01T11:59:08Z",
+  "checkedAt": "2026-12-01T11:59:08Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "SU_wn1NxYWM",
-      "thumbnail": "https://i.ytimg.com/vi/SU_wn1NxYWM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/SU_wn1NxYWM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=SU_wn1NxYWM",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-30T09:58:49Z",
-      "episodeDate": "2026-11-30",
-      "durationSec": 3318,
+      "videoId": "EISWVIkB7Qg",
+      "thumbnail": "https://i.ytimg.com/vi/EISWVIkB7Qg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/EISWVIkB7Qg?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=EISWVIkB7Qg",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-01T10:59:08Z",
+      "episodeDate": "2026-12-01",
+      "durationSec": 3572,
       "parts": [
         {
-          "videoId": "SU_wn1NxYWM",
-          "title": "10 12 LE ZÉNITH PART1 DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3318,
-          "publishedAt": "2026-11-30T09:58:49Z"
+          "videoId": "EISWVIkB7Qg",
+          "title": "10 12 LE ZÉNITH PART1 DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3572,
+          "publishedAt": "2026-12-01T10:59:08Z"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "1Ws4P9JuVqw",
-      "thumbnail": "https://i.ytimg.com/vi/1Ws4P9JuVqw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/1Ws4P9JuVqw?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=1Ws4P9JuVqw",
-      "videoTitle": "10 12 LE ZÉNITH PART2 DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-30T11:23:21Z",
-      "episodeDate": "2026-11-30",
-      "durationSec": 3086,
+      "videoId": "OSUEnyTqHhI",
+      "thumbnail": "https://i.ytimg.com/vi/OSUEnyTqHhI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OSUEnyTqHhI?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=OSUEnyTqHhI",
+      "videoTitle": "10 12 LE ZÉNITH PART2 DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-01T10:59:08Z",
+      "episodeDate": "2026-12-01",
+      "durationSec": 2769,
       "parts": [
         {
-          "videoId": "1Ws4P9JuVqw",
-          "title": "10 12 LE ZÉNITH PART2 DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3086,
-          "publishedAt": "2026-11-30T11:23:21Z"
+          "videoId": "OSUEnyTqHhI",
+          "title": "10 12 LE ZÉNITH PART2 DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2769,
+          "publishedAt": "2026-12-01T10:59:08Z"
         }
       ]
     },
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "ExUqrvhIokI",
-      "thumbnail": "https://i.ytimg.com/vi/ExUqrvhIokI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ExUqrvhIokI?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=ExUqrvhIokI",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-30T09:10:49Z",
-      "episodeDate": "2026-11-30",
-      "durationSec": 2126,
+      "videoId": "ncOMUbfahYc",
+      "thumbnail": "https://i.ytimg.com/vi/ncOMUbfahYc/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ncOMUbfahYc?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=ncOMUbfahYc",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-01T08:59:08Z",
+      "episodeDate": "2026-12-01",
+      "durationSec": 2130,
       "parts": [
         {
-          "videoId": "ExUqrvhIokI",
-          "title": "LA REVUE DES GRANDES UNES DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2126,
-          "publishedAt": "2026-11-30T09:10:49Z"
+          "videoId": "ncOMUbfahYc",
+          "title": "LA REVUE DES GRANDES UNES DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2130,
+          "publishedAt": "2026-12-01T08:59:08Z"
         }
       ]
     },
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "fFIEk5U6iDM",
-      "thumbnail": "https://i.ytimg.com/vi/fFIEk5U6iDM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/fFIEk5U6iDM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=fFIEk5U6iDM",
-      "videoTitle": "JTB 12H DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-30T12:23:21Z",
-      "episodeDate": "2026-11-30",
-      "durationSec": 1650,
+      "videoId": "UUCaFuyNNqc",
+      "thumbnail": "https://i.ytimg.com/vi/UUCaFuyNNqc/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UUCaFuyNNqc?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=UUCaFuyNNqc",
+      "videoTitle": "JTB 12H DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-01T11:33:08Z",
+      "episodeDate": "2026-12-01",
+      "durationSec": 1397,
       "parts": [
         {
-          "videoId": "fFIEk5U6iDM",
-          "title": "JTB 12H DU LUNDI 30 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1650,
-          "publishedAt": "2026-11-30T12:23:21Z"
+          "videoId": "UUCaFuyNNqc",
+          "title": "JTB 12H DU MARDI 1er DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1397,
+          "publishedAt": "2026-12-01T11:33:08Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H DU 30 NOVEMBRE 2026",
       "publishedAt": "2026-11-30T20:23:21Z",
       "episodeDate": "2026-11-30",
-      "durationSec": 2521,
+      "durationSec": 2530,
       "parts": [
         {
           "videoId": "arDypSnUHTA",
           "title": "LE 20H DU 30 NOVEMBRE 2026",
-          "durationSec": 2521,
+          "durationSec": 2530,
           "publishedAt": "2026-11-30T20:23:21Z"
         }
       ]
