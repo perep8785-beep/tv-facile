@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T08:14:03Z",
-  "checkedAt": "2026-12-04T08:14:03Z",
+  "generatedAt": "2026-12-04T17:02:04Z",
+  "checkedAt": "2026-12-04T17:02:04Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "3LDiYyNZhUI",
-      "thumbnail": "https://i.ytimg.com/vi/3LDiYyNZhUI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/3LDiYyNZhUI?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=3LDiYyNZhUI",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-03T10:53:18Z",
-      "episodeDate": "2026-12-03",
-      "durationSec": 3032,
+      "videoId": "fLOu7sQXZ9A",
+      "thumbnail": "https://i.ytimg.com/vi/fLOu7sQXZ9A/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/fLOu7sQXZ9A?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=fLOu7sQXZ9A",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-04T10:02:04Z",
+      "episodeDate": "2026-12-04",
+      "durationSec": 3234,
       "parts": [
         {
-          "videoId": "3LDiYyNZhUI",
-          "title": "10 12 LE ZÉNITH PART1 DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3032,
-          "publishedAt": "2026-12-03T10:53:18Z"
+          "videoId": "fLOu7sQXZ9A",
+          "title": "10 12 LE ZÉNITH PART1 DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3234,
+          "publishedAt": "2026-12-04T10:02:04Z"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "ioHuHcYi3-4",
-      "thumbnail": "https://i.ytimg.com/vi/ioHuHcYi3-4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ioHuHcYi3-4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=ioHuHcYi3-4",
-      "videoTitle": "10 12 LE ZÉNITH PART2 DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-03T11:53:18Z",
-      "episodeDate": "2026-12-03",
-      "durationSec": 3088,
+      "videoId": "rhMx4i_5Sgs",
+      "thumbnail": "https://i.ytimg.com/vi/rhMx4i_5Sgs/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rhMx4i_5Sgs?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=rhMx4i_5Sgs",
+      "videoTitle": "10 12 LE ZÉNITH PART2 DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-04T11:02:04Z",
+      "episodeDate": "2026-12-04",
+      "durationSec": 3420,
       "parts": [
         {
-          "videoId": "ioHuHcYi3-4",
-          "title": "10 12 LE ZÉNITH PART2 DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3088,
-          "publishedAt": "2026-12-03T11:53:18Z"
+          "videoId": "rhMx4i_5Sgs",
+          "title": "10 12 LE ZÉNITH PART2 DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3420,
+          "publishedAt": "2026-12-04T11:02:04Z"
         }
       ]
     },
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "ew6C__Jnr6M",
-      "thumbnail": "https://i.ytimg.com/vi/ew6C__Jnr6M/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ew6C__Jnr6M?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=ew6C__Jnr6M",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-03T09:53:18Z",
-      "episodeDate": "2026-12-03",
-      "durationSec": 1711,
+      "videoId": "_td4LgP0pYo",
+      "thumbnail": "https://i.ytimg.com/vi/_td4LgP0pYo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/_td4LgP0pYo?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=_td4LgP0pYo",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-04T09:02:04Z",
+      "episodeDate": "2026-12-04",
+      "durationSec": 1734,
       "parts": [
         {
-          "videoId": "ew6C__Jnr6M",
-          "title": "LA REVUE DES GRANDES UNES DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1711,
-          "publishedAt": "2026-12-03T09:53:18Z"
+          "videoId": "_td4LgP0pYo",
+          "title": "LA REVUE DES GRANDES UNES DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1734,
+          "publishedAt": "2026-12-04T09:02:04Z"
         }
       ]
     },
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "R7k-bjnqUwc",
-      "thumbnail": "https://i.ytimg.com/vi/R7k-bjnqUwc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/R7k-bjnqUwc?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=R7k-bjnqUwc",
-      "videoTitle": "JTB 12H DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-03T11:53:18Z",
-      "episodeDate": "2026-12-03",
-      "durationSec": 1762,
+      "videoId": "5hMGd9Wtt2o",
+      "thumbnail": "https://i.ytimg.com/vi/5hMGd9Wtt2o/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5hMGd9Wtt2o?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=5hMGd9Wtt2o",
+      "videoTitle": "JTB 12H DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-04T12:02:04Z",
+      "episodeDate": "2026-12-04",
+      "durationSec": 1818,
       "parts": [
         {
-          "videoId": "R7k-bjnqUwc",
-          "title": "JTB 12H DU JEUDI 03 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1762,
-          "publishedAt": "2026-12-03T11:53:18Z"
+          "videoId": "5hMGd9Wtt2o",
+          "title": "JTB 12H DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1818,
+          "publishedAt": "2026-12-04T12:02:04Z"
         }
       ]
     },
@@ -191,15 +191,21 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "miuu0ECD47E",
-      "thumbnail": "https://i.ytimg.com/vi/miuu0ECD47E/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/miuu0ECD47E?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=miuu0ECD47E",
-      "videoTitle": "ÉQUINOXE SOIR \"Commerce de détail au Cameroun : Les étrangers en terrain conquis.\" DU 03 12 2026",
-      "publishedAt": "2026-12-03T19:14:03Z",
+      "videoId": "_js7E3ZlZvs",
+      "thumbnail": "https://i.ytimg.com/vi/_js7E3ZlZvs/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/_js7E3ZlZvs?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=_js7E3ZlZvs",
+      "videoTitle": "ÉQUINOXE SOIR \"Même parti, même circonscription... listes multiples\" - ÉQUINOXE TV",
+      "publishedAt": "2026-12-03T17:02:04Z",
       "episodeDate": "2026-12-03",
-      "durationSec": 2212,
+      "durationSec": 4823,
       "parts": [
+        {
+          "videoId": "_js7E3ZlZvs",
+          "title": "ÉQUINOXE SOIR \"Même parti, même circonscription... listes multiples\" - ÉQUINOXE TV",
+          "durationSec": 2611,
+          "publishedAt": "2026-12-03T17:02:04Z"
+        },
         {
           "videoId": "miuu0ECD47E",
           "title": "ÉQUINOXE SOIR \"Commerce de détail au Cameroun : Les étrangers en terrain conquis.\" DU 03 12 2026",
@@ -217,20 +223,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "5zVtzuHd44o",
-      "thumbnail": "https://i.ytimg.com/vi/5zVtzuHd44o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/5zVtzuHd44o?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=5zVtzuHd44o",
-      "videoTitle": "PIDGIN NEWS WEDNESDAY DECEMBER 03, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-12-03T12:30:18Z",
-      "episodeDate": "2026-12-03",
-      "durationSec": 1674,
+      "videoId": "w29I0RA20OM",
+      "thumbnail": "https://i.ytimg.com/vi/w29I0RA20OM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/w29I0RA20OM?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=w29I0RA20OM",
+      "videoTitle": "PIDGIN NEWS FRIDAY DECEMBER 04, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-04T13:02:04Z",
+      "episodeDate": "2026-12-04",
+      "durationSec": 1833,
       "parts": [
         {
-          "videoId": "5zVtzuHd44o",
-          "title": "PIDGIN NEWS WEDNESDAY DECEMBER 03, 2026 - EQUINOXE TV",
-          "durationSec": 1674,
-          "publishedAt": "2026-12-03T12:30:18Z"
+          "videoId": "w29I0RA20OM",
+          "title": "PIDGIN NEWS FRIDAY DECEMBER 04, 2026 - EQUINOXE TV",
+          "durationSec": 1833,
+          "publishedAt": "2026-12-04T13:02:04Z"
         }
       ]
     },
