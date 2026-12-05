@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T23:53:28Z",
-  "checkedAt": "2026-12-04T23:53:28Z",
+  "generatedAt": "2026-12-05T14:43:33Z",
+  "checkedAt": "2026-12-05T14:43:33Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "5hMGd9Wtt2o",
-      "thumbnail": "https://i.ytimg.com/vi/5hMGd9Wtt2o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/5hMGd9Wtt2o?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=5hMGd9Wtt2o",
-      "videoTitle": "JTB 12H DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-04T12:02:04Z",
-      "episodeDate": "2026-12-04",
-      "durationSec": 1818,
+      "videoId": "8yttMWveCOY",
+      "thumbnail": "https://i.ytimg.com/vi/8yttMWveCOY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/8yttMWveCOY?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=8yttMWveCOY",
+      "videoTitle": "JTB 12H DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-05T11:43:33Z",
+      "episodeDate": "2026-12-05",
+      "durationSec": 1957,
       "parts": [
         {
-          "videoId": "5hMGd9Wtt2o",
-          "title": "JTB 12H DU VENDREDI 04 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1818,
-          "publishedAt": "2026-12-04T12:02:04Z"
+          "videoId": "8yttMWveCOY",
+          "title": "JTB 12H DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1957,
+          "publishedAt": "2026-12-05T11:43:33Z"
         }
       ]
     },
@@ -242,21 +242,21 @@
       "spoken": "Pidgin News Debate",
       "freq": "weekly",
       "found": true,
-      "status": "preserved",
-      "videoId": "-LGGOcp4VvA",
-      "thumbnail": "https://i.ytimg.com/vi/-LGGOcp4VvA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/-LGGOcp4VvA?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=-LGGOcp4VvA",
-      "videoTitle": "PIDGIN NEWS DEBATE SATURDAY NOVEMBER 21, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-11-28T12:49:20Z",
-      "episodeDate": "2026-11-21",
-      "durationSec": 3709,
+      "status": "found",
+      "videoId": "TLDe4pgwDss",
+      "thumbnail": "https://i.ytimg.com/vi/TLDe4pgwDss/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/TLDe4pgwDss?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=TLDe4pgwDss",
+      "videoTitle": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 05, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-05T12:43:33Z",
+      "episodeDate": "2026-12-05",
+      "durationSec": 3427,
       "parts": [
         {
-          "videoId": "-LGGOcp4VvA",
-          "title": "PIDGIN NEWS DEBATE SATURDAY NOVEMBER 21, 2026 - EQUINOXE TV",
-          "durationSec": 3709,
-          "publishedAt": "2026-11-28T12:49:20Z"
+          "videoId": "TLDe4pgwDss",
+          "title": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 05, 2026 - EQUINOXE TV",
+          "durationSec": 3427,
+          "publishedAt": "2026-12-05T12:43:33Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H  DU 04 DECEMBRE 2026",
       "publishedAt": "2026-12-04T19:53:28Z",
       "episodeDate": "2026-12-04",
-      "durationSec": 1559,
+      "durationSec": 1556,
       "parts": [
         {
           "videoId": "n8fDxVJP5Xo",
           "title": "LE 20H  DU 04 DECEMBRE 2026",
-          "durationSec": 1559,
+          "durationSec": 1556,
           "publishedAt": "2026-12-04T19:53:28Z"
         }
       ]
