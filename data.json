@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T14:43:33Z",
-  "checkedAt": "2026-12-05T14:43:33Z",
+  "generatedAt": "2026-12-05T22:00:47Z",
+  "checkedAt": "2026-12-05T22:00:47Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -146,13 +146,19 @@
       "videoTitle": "JTB 12H DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
       "publishedAt": "2026-12-05T11:43:33Z",
       "episodeDate": "2026-12-05",
-      "durationSec": 1957,
+      "durationSec": 3449,
       "parts": [
         {
           "videoId": "8yttMWveCOY",
           "title": "JTB 12H DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
           "durationSec": 1957,
           "publishedAt": "2026-12-05T11:43:33Z"
+        },
+        {
+          "videoId": "EWTVQhMwE58",
+          "title": "20H BILINGUE DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1492,
+          "publishedAt": "2026-12-05T20:00:47Z"
         }
       ]
     },
@@ -346,7 +352,7 @@
       "spoken": "Le journal d'Info TV",
       "freq": "daily",
       "found": true,
-      "status": "found",
+      "status": "preserved",
       "videoId": "n8fDxVJP5Xo",
       "thumbnail": "https://i.ytimg.com/vi/n8fDxVJP5Xo/hqdefault.jpg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/n8fDxVJP5Xo?rel=0&playsinline=1",
