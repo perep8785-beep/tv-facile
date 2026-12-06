@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T03:13:38Z",
-  "checkedAt": "2026-12-06T11:58:43Z",
+  "generatedAt": "2026-12-06T20:07:37Z",
+  "checkedAt": "2026-12-06T20:07:37Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,26 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "8yttMWveCOY",
-      "thumbnail": "https://i.ytimg.com/vi/8yttMWveCOY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/8yttMWveCOY?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=8yttMWveCOY",
-      "videoTitle": "JTB 12H DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-05T11:43:33Z",
-      "episodeDate": "2026-12-05",
-      "durationSec": 3449,
+      "videoId": "zHJVIfe_eak",
+      "thumbnail": "https://i.ytimg.com/vi/zHJVIfe_eak/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zHJVIfe_eak?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=zHJVIfe_eak",
+      "videoTitle": "20H BILINGUE DU DIMANCHE 06 NOVEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-06T19:35:37Z",
+      "episodeDate": "2026-12-06",
+      "durationSec": 1804,
       "parts": [
         {
-          "videoId": "8yttMWveCOY",
-          "title": "JTB 12H DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1957,
-          "publishedAt": "2026-12-05T11:43:33Z"
-        },
-        {
-          "videoId": "EWTVQhMwE58",
-          "title": "20H BILINGUE DU SAMEDI 05 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1492,
-          "publishedAt": "2026-12-05T20:00:47Z"
+          "videoId": "zHJVIfe_eak",
+          "title": "20H BILINGUE DU DIMANCHE 06 NOVEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1804,
+          "publishedAt": "2026-12-06T19:35:37Z"
         }
       ]
     },
@@ -171,20 +165,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "rUgBNo8xn2Y",
-      "thumbnail": "https://i.ytimg.com/vi/rUgBNo8xn2Y/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/rUgBNo8xn2Y?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=rUgBNo8xn2Y",
-      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 29 NOVEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-11-29T13:04:36Z",
-      "episodeDate": "2026-11-29",
-      "durationSec": 6897,
+      "videoId": "EC7m_UCvJME",
+      "thumbnail": "https://i.ytimg.com/vi/EC7m_UCvJME/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/EC7m_UCvJME?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=EC7m_UCvJME",
+      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 06 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-06T13:07:37Z",
+      "episodeDate": "2026-12-06",
+      "durationSec": 6643,
       "parts": [
         {
-          "videoId": "rUgBNo8xn2Y",
-          "title": "DROIT DE RÉPONSE DU DIMANCHE 29 NOVEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 6897,
-          "publishedAt": "2026-11-29T13:04:36Z"
+          "videoId": "EC7m_UCvJME",
+          "title": "DROIT DE RÉPONSE DU DIMANCHE 06 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 6643,
+          "publishedAt": "2026-12-06T13:07:37Z"
         }
       ]
     },
@@ -353,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "n8fDxVJP5Xo",
-      "thumbnail": "https://i.ytimg.com/vi/n8fDxVJP5Xo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/n8fDxVJP5Xo?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=n8fDxVJP5Xo",
-      "videoTitle": "LE 20H  DU 04 DECEMBRE 2026",
-      "publishedAt": "2026-12-04T19:53:28Z",
-      "episodeDate": "2026-12-04",
-      "durationSec": 1556,
+      "videoId": "HT-7kjW2gVg",
+      "thumbnail": "https://i.ytimg.com/vi/HT-7kjW2gVg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/HT-7kjW2gVg?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=HT-7kjW2gVg",
+      "videoTitle": "LE 20H00 BILINGUE DU 06 DECEMBRE 2026",
+      "publishedAt": "2026-12-06T19:31:37Z",
+      "episodeDate": "2026-12-06",
+      "durationSec": 1830,
       "parts": [
         {
-          "videoId": "n8fDxVJP5Xo",
-          "title": "LE 20H  DU 04 DECEMBRE 2026",
-          "durationSec": 1556,
-          "publishedAt": "2026-12-04T19:53:28Z"
+          "videoId": "HT-7kjW2gVg",
+          "title": "LE 20H00 BILINGUE DU 06 DECEMBRE 2026",
+          "durationSec": 1830,
+          "publishedAt": "2026-12-06T19:31:37Z"
         }
       ]
     },
@@ -379,20 +373,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "OKpYTfdFm_o",
-      "thumbnail": "https://i.ytimg.com/vi/OKpYTfdFm_o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/OKpYTfdFm_o?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=OKpYTfdFm_o",
+      "videoId": "evEwsJwJfsw",
+      "thumbnail": "https://i.ytimg.com/vi/evEwsJwJfsw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/evEwsJwJfsw?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=evEwsJwJfsw",
       "videoTitle": "CLUB D'ÉLITES",
-      "publishedAt": "2026-11-30T10:32:47Z",
-      "episodeDate": "2026-11-30",
-      "durationSec": 6231,
+      "publishedAt": "2026-12-06T14:07:37Z",
+      "episodeDate": "2026-12-06",
+      "durationSec": 7053,
       "parts": [
         {
-          "videoId": "OKpYTfdFm_o",
+          "videoId": "evEwsJwJfsw",
           "title": "CLUB D'ÉLITES",
-          "durationSec": 6231,
-          "publishedAt": "2026-11-30T10:32:47Z"
+          "durationSec": 7053,
+          "publishedAt": "2026-12-06T14:07:37Z"
         }
       ]
     }
