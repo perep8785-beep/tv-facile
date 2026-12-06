@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T22:00:47Z",
-  "checkedAt": "2026-12-05T22:00:47Z",
+  "generatedAt": "2026-12-06T03:13:38Z",
+  "checkedAt": "2026-12-06T03:13:38Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -352,7 +352,7 @@
       "spoken": "Le journal d'Info TV",
       "freq": "daily",
       "found": true,
-      "status": "preserved",
+      "status": "found",
       "videoId": "n8fDxVJP5Xo",
       "thumbnail": "https://i.ytimg.com/vi/n8fDxVJP5Xo/hqdefault.jpg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/n8fDxVJP5Xo?rel=0&playsinline=1",
