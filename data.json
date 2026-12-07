@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T20:07:37Z",
-  "checkedAt": "2026-12-06T20:07:37Z",
+  "generatedAt": "2026-12-07T10:53:38Z",
+  "checkedAt": "2026-12-07T10:53:38Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H00 BILINGUE DU 06 DECEMBRE 2026",
       "publishedAt": "2026-12-06T19:31:37Z",
       "episodeDate": "2026-12-06",
-      "durationSec": 1830,
+      "durationSec": 1829,
       "parts": [
         {
           "videoId": "HT-7kjW2gVg",
           "title": "LE 20H00 BILINGUE DU 06 DECEMBRE 2026",
-          "durationSec": 1830,
+          "durationSec": 1829,
           "publishedAt": "2026-12-06T19:31:37Z"
         }
       ]
@@ -380,12 +380,12 @@
       "videoTitle": "CLUB D'ÉLITES",
       "publishedAt": "2026-12-06T14:07:37Z",
       "episodeDate": "2026-12-06",
-      "durationSec": 7053,
+      "durationSec": 6963,
       "parts": [
         {
           "videoId": "evEwsJwJfsw",
           "title": "CLUB D'ÉLITES",
-          "durationSec": 7053,
+          "durationSec": 6963,
           "publishedAt": "2026-12-06T14:07:37Z"
         }
       ]
