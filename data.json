@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T02:19:45Z",
-  "checkedAt": "2026-12-13T02:19:45Z",
+  "generatedAt": "2026-12-13T16:22:52Z",
+  "checkedAt": "2026-12-13T16:22:52Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -165,20 +165,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "EC7m_UCvJME",
-      "thumbnail": "https://i.ytimg.com/vi/EC7m_UCvJME/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/EC7m_UCvJME?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=EC7m_UCvJME",
-      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 06 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-06T13:07:37Z",
-      "episodeDate": "2026-12-06",
-      "durationSec": 6643,
+      "videoId": "hoy-kWqo0C4",
+      "thumbnail": "https://i.ytimg.com/vi/hoy-kWqo0C4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hoy-kWqo0C4?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=hoy-kWqo0C4",
+      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-13T13:22:52Z",
+      "episodeDate": "2026-12-13",
+      "durationSec": 6937,
       "parts": [
         {
-          "videoId": "EC7m_UCvJME",
-          "title": "DROIT DE RÉPONSE DU DIMANCHE 06 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 6643,
-          "publishedAt": "2026-12-06T13:07:37Z"
+          "videoId": "hoy-kWqo0C4",
+          "title": "DROIT DE RÉPONSE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 6937,
+          "publishedAt": "2026-12-13T13:22:52Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H BILINGUE  DU 12  DECEMBRE 2026",
       "publishedAt": "2026-12-12T20:19:45Z",
       "episodeDate": "2026-12-12",
-      "durationSec": 2287,
+      "durationSec": 2297,
       "parts": [
         {
           "videoId": "YhsXPAcdbpg",
           "title": "LE 20H BILINGUE  DU 12  DECEMBRE 2026",
-          "durationSec": 2287,
+          "durationSec": 2297,
           "publishedAt": "2026-12-12T20:19:45Z"
         }
       ]
@@ -373,20 +373,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "evEwsJwJfsw",
-      "thumbnail": "https://i.ytimg.com/vi/evEwsJwJfsw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/evEwsJwJfsw?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=evEwsJwJfsw",
+      "videoId": "etFsVBlk-d4",
+      "thumbnail": "https://i.ytimg.com/vi/etFsVBlk-d4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/etFsVBlk-d4?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=etFsVBlk-d4",
       "videoTitle": "CLUB D'ÉLITES",
-      "publishedAt": "2026-12-06T14:07:37Z",
-      "episodeDate": "2026-12-06",
-      "durationSec": 6727,
+      "publishedAt": "2026-12-13T14:22:52Z",
+      "episodeDate": "2026-12-13",
+      "durationSec": 12212,
       "parts": [
         {
-          "videoId": "evEwsJwJfsw",
+          "videoId": "etFsVBlk-d4",
           "title": "CLUB D'ÉLITES",
-          "durationSec": 6727,
-          "publishedAt": "2026-12-06T14:07:37Z"
+          "durationSec": 12212,
+          "publishedAt": "2026-12-13T14:22:52Z"
         }
       ]
     }
