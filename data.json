@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T10:31:15Z",
-  "checkedAt": "2026-12-12T10:31:15Z",
+  "generatedAt": "2026-12-13T02:19:45Z",
+  "checkedAt": "2026-12-13T02:19:45Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "e2--MU7u9PQ",
-      "thumbnail": "https://i.ytimg.com/vi/e2--MU7u9PQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/e2--MU7u9PQ?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=e2--MU7u9PQ",
-      "videoTitle": "JTB 12H DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-11T12:08:08Z",
-      "episodeDate": "2026-12-11",
-      "durationSec": 1652,
+      "videoId": "un0AGOZnI3s",
+      "thumbnail": "https://i.ytimg.com/vi/un0AGOZnI3s/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/un0AGOZnI3s?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=un0AGOZnI3s",
+      "videoTitle": "20H BILINGUE DU SAMEDI 12 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-12T20:19:45Z",
+      "episodeDate": "2026-12-12",
+      "durationSec": 2123,
       "parts": [
         {
-          "videoId": "e2--MU7u9PQ",
-          "title": "JTB 12H DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1652,
-          "publishedAt": "2026-12-11T12:08:08Z"
+          "videoId": "un0AGOZnI3s",
+          "title": "20H BILINGUE DU SAMEDI 12 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2123,
+          "publishedAt": "2026-12-12T20:19:45Z"
         }
       ]
     },
@@ -243,20 +243,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "TLDe4pgwDss",
-      "thumbnail": "https://i.ytimg.com/vi/TLDe4pgwDss/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/TLDe4pgwDss?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=TLDe4pgwDss",
-      "videoTitle": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 05, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-12-05T12:43:33Z",
-      "episodeDate": "2026-12-05",
-      "durationSec": 3427,
+      "videoId": "I3itg942Kz0",
+      "thumbnail": "https://i.ytimg.com/vi/I3itg942Kz0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/I3itg942Kz0?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=I3itg942Kz0",
+      "videoTitle": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 12, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-12T13:19:45Z",
+      "episodeDate": "2026-12-12",
+      "durationSec": 2101,
       "parts": [
         {
-          "videoId": "TLDe4pgwDss",
-          "title": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 05, 2026 - EQUINOXE TV",
-          "durationSec": 3427,
-          "publishedAt": "2026-12-05T12:43:33Z"
+          "videoId": "I3itg942Kz0",
+          "title": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 12, 2026 - EQUINOXE TV",
+          "durationSec": 2101,
+          "publishedAt": "2026-12-12T13:19:45Z"
         }
       ]
     },
@@ -347,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "OQHrzG9BiQ4",
-      "thumbnail": "https://i.ytimg.com/vi/OQHrzG9BiQ4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/OQHrzG9BiQ4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=OQHrzG9BiQ4",
-      "videoTitle": "LE 20H DU 11  DECEMBRE 2026",
-      "publishedAt": "2026-12-11T19:35:08Z",
-      "episodeDate": "2026-12-11",
-      "durationSec": 2063,
+      "videoId": "YhsXPAcdbpg",
+      "thumbnail": "https://i.ytimg.com/vi/YhsXPAcdbpg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/YhsXPAcdbpg?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=YhsXPAcdbpg",
+      "videoTitle": "LE 20H BILINGUE  DU 12  DECEMBRE 2026",
+      "publishedAt": "2026-12-12T20:19:45Z",
+      "episodeDate": "2026-12-12",
+      "durationSec": 2287,
       "parts": [
         {
-          "videoId": "OQHrzG9BiQ4",
-          "title": "LE 20H DU 11  DECEMBRE 2026",
-          "durationSec": 2063,
-          "publishedAt": "2026-12-11T19:35:08Z"
+          "videoId": "YhsXPAcdbpg",
+          "title": "LE 20H BILINGUE  DU 12  DECEMBRE 2026",
+          "durationSec": 2287,
+          "publishedAt": "2026-12-12T20:19:45Z"
         }
       ]
     },
