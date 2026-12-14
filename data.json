@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T16:22:52Z",
-  "checkedAt": "2026-12-13T16:22:52Z",
+  "generatedAt": "2026-12-14T06:37:01Z",
+  "checkedAt": "2026-12-14T06:37:01Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "un0AGOZnI3s",
-      "thumbnail": "https://i.ytimg.com/vi/un0AGOZnI3s/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/un0AGOZnI3s?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=un0AGOZnI3s",
-      "videoTitle": "20H BILINGUE DU SAMEDI 12 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-12T20:19:45Z",
-      "episodeDate": "2026-12-12",
-      "durationSec": 2123,
+      "videoId": "CjWUdFYYMFY",
+      "thumbnail": "https://i.ytimg.com/vi/CjWUdFYYMFY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CjWUdFYYMFY?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=CjWUdFYYMFY",
+      "videoTitle": "20H BILINGUE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-13T19:37:01Z",
+      "episodeDate": "2026-12-13",
+      "durationSec": 2048,
       "parts": [
         {
-          "videoId": "un0AGOZnI3s",
-          "title": "20H BILINGUE DU SAMEDI 12 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2123,
-          "publishedAt": "2026-12-12T20:19:45Z"
+          "videoId": "CjWUdFYYMFY",
+          "title": "20H BILINGUE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2048,
+          "publishedAt": "2026-12-13T19:37:01Z"
         }
       ]
     },
