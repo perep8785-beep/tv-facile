@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T06:37:01Z",
-  "checkedAt": "2026-12-14T06:37:01Z",
+  "generatedAt": "2026-12-15T02:43:40Z",
+  "checkedAt": "2026-12-15T02:43:40Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "CnK-yDoF3Cs",
-      "thumbnail": "https://i.ytimg.com/vi/CnK-yDoF3Cs/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CnK-yDoF3Cs?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=CnK-yDoF3Cs",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-11T10:08:08Z",
-      "episodeDate": "2026-12-11",
-      "durationSec": 3339,
+      "videoId": "o0sGzMc1MSw",
+      "thumbnail": "https://i.ytimg.com/vi/o0sGzMc1MSw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/o0sGzMc1MSw?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=o0sGzMc1MSw",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-14T10:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 2714,
       "parts": [
         {
-          "videoId": "CnK-yDoF3Cs",
-          "title": "10 12 LE ZÉNITH PART1 DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3339,
-          "publishedAt": "2026-12-11T10:08:08Z"
+          "videoId": "o0sGzMc1MSw",
+          "title": "10 12 LE ZÉNITH PART1 DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2714,
+          "publishedAt": "2026-12-14T10:43:40Z"
         }
       ]
     },
@@ -61,20 +61,26 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "Vr8wTxs-74s",
-      "thumbnail": "https://i.ytimg.com/vi/Vr8wTxs-74s/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Vr8wTxs-74s?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=Vr8wTxs-74s",
-      "videoTitle": "10 12 LE ZÉNITH PART2 DU JEUDI 10 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-10T11:41:43Z",
-      "episodeDate": "2026-12-10",
-      "durationSec": 3393,
+      "videoId": "w7BxlVIdMuI",
+      "thumbnail": "https://i.ytimg.com/vi/w7BxlVIdMuI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/w7BxlVIdMuI?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=w7BxlVIdMuI",
+      "videoTitle": "10 12 LE ZÉNITH PART2 DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-14T10:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 2583,
       "parts": [
         {
-          "videoId": "Vr8wTxs-74s",
-          "title": "10 12 LE ZÉNITH PART2 DU JEUDI 10 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3393,
-          "publishedAt": "2026-12-10T11:41:43Z"
+          "videoId": "w7BxlVIdMuI",
+          "title": "10 12 LE ZÉNITH PART2 DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1955,
+          "publishedAt": "2026-12-14T10:43:40Z"
+        },
+        {
+          "videoId": "Fra_-TPzLIM",
+          "title": "10 12 LE ZÉNITH PART2 DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 628,
+          "publishedAt": "2026-12-14T11:43:40Z"
         }
       ]
     },
@@ -87,20 +93,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "JiPFqfKVwLE",
-      "thumbnail": "https://i.ytimg.com/vi/JiPFqfKVwLE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/JiPFqfKVwLE?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=JiPFqfKVwLE",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-11T09:08:08Z",
-      "episodeDate": "2026-12-11",
-      "durationSec": 1689,
+      "videoId": "I5k9-mjWKRo",
+      "thumbnail": "https://i.ytimg.com/vi/I5k9-mjWKRo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/I5k9-mjWKRo?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=I5k9-mjWKRo",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-14T09:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 1686,
       "parts": [
         {
-          "videoId": "JiPFqfKVwLE",
-          "title": "LA REVUE DES GRANDES UNES DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1689,
-          "publishedAt": "2026-12-11T09:08:08Z"
+          "videoId": "I5k9-mjWKRo",
+          "title": "LA REVUE DES GRANDES UNES DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1686,
+          "publishedAt": "2026-12-14T09:43:40Z"
         }
       ]
     },
@@ -113,20 +119,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "QaiwpEpviGQ",
-      "thumbnail": "https://i.ytimg.com/vi/QaiwpEpviGQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QaiwpEpviGQ?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=QaiwpEpviGQ",
-      "videoTitle": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-11T19:55:08Z",
-      "episodeDate": "2026-12-11",
-      "durationSec": 3269,
+      "videoId": "QxW-gZw2jOI",
+      "thumbnail": "https://i.ytimg.com/vi/QxW-gZw2jOI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QxW-gZw2jOI?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=QxW-gZw2jOI",
+      "videoTitle": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-14T20:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 3273,
       "parts": [
         {
-          "videoId": "QaiwpEpviGQ",
-          "title": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU VENDREDI 11 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3269,
-          "publishedAt": "2026-12-11T19:55:08Z"
+          "videoId": "QxW-gZw2jOI",
+          "title": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3273,
+          "publishedAt": "2026-12-14T20:43:40Z"
         }
       ]
     },
@@ -139,20 +145,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "CjWUdFYYMFY",
-      "thumbnail": "https://i.ytimg.com/vi/CjWUdFYYMFY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CjWUdFYYMFY?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=CjWUdFYYMFY",
-      "videoTitle": "20H BILINGUE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-13T19:37:01Z",
-      "episodeDate": "2026-12-13",
-      "durationSec": 2048,
+      "videoId": "Oueq6yFsQUw",
+      "thumbnail": "https://i.ytimg.com/vi/Oueq6yFsQUw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Oueq6yFsQUw?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=Oueq6yFsQUw",
+      "videoTitle": "JTB 12H DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-14T11:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 1192,
       "parts": [
         {
-          "videoId": "CjWUdFYYMFY",
-          "title": "20H BILINGUE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2048,
-          "publishedAt": "2026-12-13T19:37:01Z"
+          "videoId": "Oueq6yFsQUw",
+          "title": "JTB 12H DU LUNDI 14 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1192,
+          "publishedAt": "2026-12-14T11:43:40Z"
         }
       ]
     },
@@ -191,20 +197,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "cTec_v7hGaE",
-      "thumbnail": "https://i.ytimg.com/vi/cTec_v7hGaE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/cTec_v7hGaE?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=cTec_v7hGaE",
-      "videoTitle": "ÉQUINOXE SOIR \"Le Minat non satisfait du travail du Conseil Electoral ?\"DU VENDREDI 11 12 2026 - ETV",
-      "publishedAt": "2026-12-11T19:08:08Z",
-      "episodeDate": "2026-12-11",
-      "durationSec": 2727,
+      "videoId": "lIiIFj-C7rg",
+      "thumbnail": "https://i.ytimg.com/vi/lIiIFj-C7rg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/lIiIFj-C7rg?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=lIiIFj-C7rg",
+      "videoTitle": "ÉQUINOXE SOIR \"La composante sociologique :Qu'est-ce qu'on y met ?\" DU LUNDI 14 DÉCEMBRE 2026 - ETV",
+      "publishedAt": "2026-12-14T19:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 2752,
       "parts": [
         {
-          "videoId": "cTec_v7hGaE",
-          "title": "ÉQUINOXE SOIR \"Le Minat non satisfait du travail du Conseil Electoral ?\"DU VENDREDI 11 12 2026 - ETV",
-          "durationSec": 2727,
-          "publishedAt": "2026-12-11T19:08:08Z"
+          "videoId": "lIiIFj-C7rg",
+          "title": "ÉQUINOXE SOIR \"La composante sociologique :Qu'est-ce qu'on y met ?\" DU LUNDI 14 DÉCEMBRE 2026 - ETV",
+          "durationSec": 2752,
+          "publishedAt": "2026-12-14T19:43:40Z"
         }
       ]
     },
@@ -217,20 +223,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "v8Ap6jrmxkc",
-      "thumbnail": "https://i.ytimg.com/vi/v8Ap6jrmxkc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/v8Ap6jrmxkc?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=v8Ap6jrmxkc",
-      "videoTitle": "PIDGIN NEWS FRIDAY DECEMBER 11, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-12-11T13:08:08Z",
-      "episodeDate": "2026-12-11",
-      "durationSec": 1634,
+      "videoId": "3NCR38-9P1I",
+      "thumbnail": "https://i.ytimg.com/vi/3NCR38-9P1I/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/3NCR38-9P1I?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=3NCR38-9P1I",
+      "videoTitle": "PIDGIN NEWS MONDAY DECEMBER 14, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-14T12:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 1719,
       "parts": [
         {
-          "videoId": "v8Ap6jrmxkc",
-          "title": "PIDGIN NEWS FRIDAY DECEMBER 11, 2026 - EQUINOXE TV",
-          "durationSec": 1634,
-          "publishedAt": "2026-12-11T13:08:08Z"
+          "videoId": "3NCR38-9P1I",
+          "title": "PIDGIN NEWS MONDAY DECEMBER 14, 2026 - EQUINOXE TV",
+          "durationSec": 1719,
+          "publishedAt": "2026-12-14T12:43:40Z"
         }
       ]
     },
@@ -347,20 +353,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "YhsXPAcdbpg",
-      "thumbnail": "https://i.ytimg.com/vi/YhsXPAcdbpg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/YhsXPAcdbpg?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=YhsXPAcdbpg",
-      "videoTitle": "LE 20H BILINGUE  DU 12  DECEMBRE 2026",
-      "publishedAt": "2026-12-12T20:19:45Z",
-      "episodeDate": "2026-12-12",
-      "durationSec": 2297,
+      "videoId": "sU75Rwb0bk4",
+      "thumbnail": "https://i.ytimg.com/vi/sU75Rwb0bk4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sU75Rwb0bk4?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=sU75Rwb0bk4",
+      "videoTitle": "LE 20H00 DU 14  DECEMBRE 2026",
+      "publishedAt": "2026-12-14T19:43:40Z",
+      "episodeDate": "2026-12-14",
+      "durationSec": 1851,
       "parts": [
         {
-          "videoId": "YhsXPAcdbpg",
-          "title": "LE 20H BILINGUE  DU 12  DECEMBRE 2026",
-          "durationSec": 2297,
-          "publishedAt": "2026-12-12T20:19:45Z"
+          "videoId": "sU75Rwb0bk4",
+          "title": "LE 20H00 DU 14  DECEMBRE 2026",
+          "durationSec": 1851,
+          "publishedAt": "2026-12-14T19:43:40Z"
         }
       ]
     },
