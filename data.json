@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T09:50:50Z",
-  "checkedAt": "2026-12-16T09:50:50Z",
+  "generatedAt": "2026-12-16T19:45:04Z",
+  "checkedAt": "2026-12-16T19:45:04Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "3dqMw0dgB5o",
-      "thumbnail": "https://i.ytimg.com/vi/3dqMw0dgB5o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/3dqMw0dgB5o?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=3dqMw0dgB5o",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-15T10:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 3152,
+      "videoId": "2KoWrO0N3k4",
+      "thumbnail": "https://i.ytimg.com/vi/2KoWrO0N3k4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2KoWrO0N3k4?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=2KoWrO0N3k4",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-16T10:45:04Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 3007,
       "parts": [
         {
-          "videoId": "3dqMw0dgB5o",
-          "title": "10 12 LE ZÉNITH PART1 DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3152,
-          "publishedAt": "2026-12-15T10:12:03Z"
+          "videoId": "2KoWrO0N3k4",
+          "title": "10 12 LE ZÉNITH PART1 DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3007,
+          "publishedAt": "2026-12-16T10:45:04Z"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "yGVbwXxqs-M",
-      "thumbnail": "https://i.ytimg.com/vi/yGVbwXxqs-M/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/yGVbwXxqs-M?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=yGVbwXxqs-M",
-      "videoTitle": "10 12 LE ZÉNITH PART2 DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-15T11:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 3212,
+      "videoId": "u0t7BMdmxvg",
+      "thumbnail": "https://i.ytimg.com/vi/u0t7BMdmxvg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/u0t7BMdmxvg?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=u0t7BMdmxvg",
+      "videoTitle": "10 12 LE ZÉNITH PART2 DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-16T11:45:04Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 3229,
       "parts": [
         {
-          "videoId": "yGVbwXxqs-M",
-          "title": "10 12 LE ZÉNITH PART2 DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3212,
-          "publishedAt": "2026-12-15T11:12:03Z"
+          "videoId": "u0t7BMdmxvg",
+          "title": "10 12 LE ZÉNITH PART2 DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3229,
+          "publishedAt": "2026-12-16T11:45:04Z"
         }
       ]
     },
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "qzxXLukgFiw",
-      "thumbnail": "https://i.ytimg.com/vi/qzxXLukgFiw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/qzxXLukgFiw?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=qzxXLukgFiw",
-      "videoTitle": "JTB 12H DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-15T12:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 1708,
+      "videoId": "kLrjf8Qzf9U",
+      "thumbnail": "https://i.ytimg.com/vi/kLrjf8Qzf9U/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kLrjf8Qzf9U?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=kLrjf8Qzf9U",
+      "videoTitle": "JTB 12H DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-16T11:45:04Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 1612,
       "parts": [
         {
-          "videoId": "qzxXLukgFiw",
-          "title": "JTB 12H DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1708,
-          "publishedAt": "2026-12-15T12:12:03Z"
+          "videoId": "kLrjf8Qzf9U",
+          "title": "JTB 12H DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1612,
+          "publishedAt": "2026-12-16T11:45:04Z"
         }
       ]
     },
@@ -191,20 +191,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "yJkvRsgladM",
-      "thumbnail": "https://i.ytimg.com/vi/yJkvRsgladM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/yJkvRsgladM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=yJkvRsgladM",
-      "videoTitle": "ÉQUINOXE SOIR \"L'opposition préfère combattre l’opposition?\" DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-15T19:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 2694,
+      "videoId": "HHioaVyoKDM",
+      "thumbnail": "https://i.ytimg.com/vi/HHioaVyoKDM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/HHioaVyoKDM?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=HHioaVyoKDM",
+      "videoTitle": "ÉQUINOXE SOIR \"Après le Conseil Electoral, au tour des magistrats: Enjeux et perspectives\" - ETV",
+      "publishedAt": "2026-12-16T18:56:04Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 2117,
       "parts": [
         {
-          "videoId": "yJkvRsgladM",
-          "title": "ÉQUINOXE SOIR \"L'opposition préfère combattre l’opposition?\" DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2694,
-          "publishedAt": "2026-12-15T19:12:03Z"
+          "videoId": "HHioaVyoKDM",
+          "title": "ÉQUINOXE SOIR \"Après le Conseil Electoral, au tour des magistrats: Enjeux et perspectives\" - ETV",
+          "durationSec": 2117,
+          "publishedAt": "2026-12-16T18:56:04Z"
         }
       ]
     },
@@ -217,20 +217,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "Alar0Yn2DYQ",
-      "thumbnail": "https://i.ytimg.com/vi/Alar0Yn2DYQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Alar0Yn2DYQ?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=Alar0Yn2DYQ",
-      "videoTitle": "PIDGIN NEWS TUESDAY DECEMBER 15, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-12-15T13:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 1438,
+      "videoId": "kG0H3bWqnrA",
+      "thumbnail": "https://i.ytimg.com/vi/kG0H3bWqnrA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kG0H3bWqnrA?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=kG0H3bWqnrA",
+      "videoTitle": "PIDGIN NEWS WEDNESDAY DECEMBER 16, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-16T12:45:04Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 1576,
       "parts": [
         {
-          "videoId": "Alar0Yn2DYQ",
-          "title": "PIDGIN NEWS TUESDAY DECEMBER 15, 2026 - EQUINOXE TV",
-          "durationSec": 1438,
-          "publishedAt": "2026-12-15T13:12:03Z"
+          "videoId": "kG0H3bWqnrA",
+          "title": "PIDGIN NEWS WEDNESDAY DECEMBER 16, 2026 - EQUINOXE TV",
+          "durationSec": 1576,
+          "publishedAt": "2026-12-16T12:45:04Z"
         }
       ]
     },
@@ -347,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "DC2jdoEisNs",
-      "thumbnail": "https://i.ytimg.com/vi/DC2jdoEisNs/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/DC2jdoEisNs?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=DC2jdoEisNs",
-      "videoTitle": "LE 20H DU 15  DECEMBRE 2026",
-      "publishedAt": "2026-12-15T20:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 2121,
+      "videoId": "MQOz21VU4oU",
+      "thumbnail": "https://i.ytimg.com/vi/MQOz21VU4oU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/MQOz21VU4oU?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=MQOz21VU4oU",
+      "videoTitle": "LE 20H DU 16 DECEMBRE 2026",
+      "publishedAt": "2026-12-16T19:32:04Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 1892,
       "parts": [
         {
-          "videoId": "DC2jdoEisNs",
-          "title": "LE 20H DU 15  DECEMBRE 2026",
-          "durationSec": 2121,
-          "publishedAt": "2026-12-15T20:12:03Z"
+          "videoId": "MQOz21VU4oU",
+          "title": "LE 20H DU 16 DECEMBRE 2026",
+          "durationSec": 1892,
+          "publishedAt": "2026-12-16T19:32:04Z"
         }
       ]
     },
