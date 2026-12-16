@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T22:12:03Z",
-  "checkedAt": "2026-12-15T22:12:03Z",
+  "generatedAt": "2026-12-16T09:50:50Z",
+  "checkedAt": "2026-12-16T09:50:50Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "OQDZFWGtj3k",
-      "thumbnail": "https://i.ytimg.com/vi/OQDZFWGtj3k/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/OQDZFWGtj3k?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=OQDZFWGtj3k",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-15T09:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 1853,
+      "videoId": "E084Z1Hz3lk",
+      "thumbnail": "https://i.ytimg.com/vi/E084Z1Hz3lk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/E084Z1Hz3lk?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=E084Z1Hz3lk",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-16T08:57:50Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 1837,
       "parts": [
         {
-          "videoId": "OQDZFWGtj3k",
-          "title": "LA REVUE DES GRANDES UNES DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1853,
-          "publishedAt": "2026-12-15T09:12:03Z"
+          "videoId": "E084Z1Hz3lk",
+          "title": "LA REVUE DES GRANDES UNES DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1837,
+          "publishedAt": "2026-12-16T08:57:50Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H DU 15  DECEMBRE 2026",
       "publishedAt": "2026-12-15T20:12:03Z",
       "episodeDate": "2026-12-15",
-      "durationSec": 2120,
+      "durationSec": 2121,
       "parts": [
         {
           "videoId": "DC2jdoEisNs",
           "title": "LE 20H DU 15  DECEMBRE 2026",
-          "durationSec": 2120,
+          "durationSec": 2121,
           "publishedAt": "2026-12-15T20:12:03Z"
         }
       ]
