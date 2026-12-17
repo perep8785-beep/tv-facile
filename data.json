@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T14:25:49Z",
-  "checkedAt": "2026-12-17T14:25:49Z",
+  "generatedAt": "2026-12-17T19:11:30Z",
+  "checkedAt": "2026-12-17T19:11:30Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -191,20 +191,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "HHioaVyoKDM",
-      "thumbnail": "https://i.ytimg.com/vi/HHioaVyoKDM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/HHioaVyoKDM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=HHioaVyoKDM",
-      "videoTitle": "ÉQUINOXE SOIR \"Après le Conseil Electoral, au tour des magistrats: Enjeux et perspectives\" - ETV",
-      "publishedAt": "2026-12-16T18:56:04Z",
-      "episodeDate": "2026-12-16",
-      "durationSec": 2117,
+      "videoId": "nSmyHUicby4",
+      "thumbnail": "https://i.ytimg.com/vi/nSmyHUicby4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/nSmyHUicby4?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=nSmyHUicby4",
+      "videoTitle": "ÉQUINOXE SOIR DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-17T18:53:30Z",
+      "episodeDate": "2026-12-17",
+      "durationSec": 2815,
       "parts": [
         {
-          "videoId": "HHioaVyoKDM",
-          "title": "ÉQUINOXE SOIR \"Après le Conseil Electoral, au tour des magistrats: Enjeux et perspectives\" - ETV",
-          "durationSec": 2117,
-          "publishedAt": "2026-12-16T18:56:04Z"
+          "videoId": "nSmyHUicby4",
+          "title": "ÉQUINOXE SOIR DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2815,
+          "publishedAt": "2026-12-17T18:53:30Z"
         }
       ]
     },
