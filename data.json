@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T19:45:04Z",
-  "checkedAt": "2026-12-16T19:45:04Z",
+  "generatedAt": "2026-12-17T01:07:29Z",
+  "checkedAt": "2026-12-17T01:07:29Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -113,20 +113,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "BhPUCl5zOlI",
-      "thumbnail": "https://i.ytimg.com/vi/BhPUCl5zOlI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/BhPUCl5zOlI?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=BhPUCl5zOlI",
-      "videoTitle": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-15T20:12:03Z",
-      "episodeDate": "2026-12-15",
-      "durationSec": 3435,
+      "videoId": "uWJiyzi4mfo",
+      "thumbnail": "https://i.ytimg.com/vi/uWJiyzi4mfo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uWJiyzi4mfo?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=uWJiyzi4mfo",
+      "videoTitle": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-16T20:07:29Z",
+      "episodeDate": "2026-12-16",
+      "durationSec": 2901,
       "parts": [
         {
-          "videoId": "BhPUCl5zOlI",
-          "title": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU MARDI 15 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3435,
-          "publishedAt": "2026-12-15T20:12:03Z"
+          "videoId": "uWJiyzi4mfo",
+          "title": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU MERCREDI 16 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2901,
+          "publishedAt": "2026-12-16T20:07:29Z"
         }
       ]
     },
