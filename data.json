@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T19:08:44Z",
-  "checkedAt": "2026-12-18T19:08:44Z",
+  "generatedAt": "2026-12-18T22:45:07Z",
+  "checkedAt": "2026-12-18T22:45:07Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -347,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "FAiqj5-AO6E",
-      "thumbnail": "https://i.ytimg.com/vi/FAiqj5-AO6E/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/FAiqj5-AO6E?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=FAiqj5-AO6E",
-      "videoTitle": "LE 20H  DU 17 DECEMBRE 2026",
-      "publishedAt": "2026-12-17T20:25:17Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 2146,
+      "videoId": "SxafJqUD-OM",
+      "thumbnail": "https://i.ytimg.com/vi/SxafJqUD-OM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SxafJqUD-OM?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=SxafJqUD-OM",
+      "videoTitle": "LE 20H00 DU 18 DECEMBRE 2026",
+      "publishedAt": "2026-12-18T20:45:07Z",
+      "episodeDate": "2026-12-18",
+      "durationSec": 3044,
       "parts": [
         {
-          "videoId": "FAiqj5-AO6E",
-          "title": "LE 20H  DU 17 DECEMBRE 2026",
-          "durationSec": 2146,
-          "publishedAt": "2026-12-17T20:25:17Z"
+          "videoId": "SxafJqUD-OM",
+          "title": "LE 20H00 DU 18 DECEMBRE 2026",
+          "durationSec": 3044,
+          "publishedAt": "2026-12-18T20:45:07Z"
         }
       ]
     },
