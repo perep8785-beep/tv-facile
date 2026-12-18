@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T22:48:03Z",
-  "checkedAt": "2026-12-18T07:40:59Z",
+  "generatedAt": "2026-12-18T14:25:17Z",
+  "checkedAt": "2026-12-18T14:25:17Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "Jm0Dq_Ldzb4",
-      "thumbnail": "https://i.ytimg.com/vi/Jm0Dq_Ldzb4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Jm0Dq_Ldzb4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=Jm0Dq_Ldzb4",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-17T10:25:49Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 3206,
+      "videoId": "rFsdz1hJv4M",
+      "thumbnail": "https://i.ytimg.com/vi/rFsdz1hJv4M/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rFsdz1hJv4M?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=rFsdz1hJv4M",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-18T10:25:17Z",
+      "episodeDate": "2026-12-18",
+      "durationSec": 2911,
       "parts": [
         {
-          "videoId": "Jm0Dq_Ldzb4",
-          "title": "10 12 LE ZÉNITH PART1 DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3206,
-          "publishedAt": "2026-12-17T10:25:49Z"
+          "videoId": "rFsdz1hJv4M",
+          "title": "10 12 LE ZÉNITH PART1 DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2911,
+          "publishedAt": "2026-12-18T10:25:17Z"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "MTfv4l9PvWc",
-      "thumbnail": "https://i.ytimg.com/vi/MTfv4l9PvWc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/MTfv4l9PvWc?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=MTfv4l9PvWc",
-      "videoTitle": "10 12 LE ZÉNITH PART2 DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-17T11:25:49Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 3288,
+      "videoId": "xsIEXNKat_o",
+      "thumbnail": "https://i.ytimg.com/vi/xsIEXNKat_o/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/xsIEXNKat_o?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=xsIEXNKat_o",
+      "videoTitle": "10 12 LE ZÉNITH PART2 DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-18T11:25:17Z",
+      "episodeDate": "2026-12-18",
+      "durationSec": 3146,
       "parts": [
         {
-          "videoId": "MTfv4l9PvWc",
-          "title": "10 12 LE ZÉNITH PART2 DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3288,
-          "publishedAt": "2026-12-17T11:25:49Z"
+          "videoId": "xsIEXNKat_o",
+          "title": "10 12 LE ZÉNITH PART2 DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3146,
+          "publishedAt": "2026-12-18T11:25:17Z"
         }
       ]
     },
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "kweIaT08nZ8",
-      "thumbnail": "https://i.ytimg.com/vi/kweIaT08nZ8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kweIaT08nZ8?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=kweIaT08nZ8",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-17T09:25:49Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 1658,
+      "videoId": "3kKTKphplc4",
+      "thumbnail": "https://i.ytimg.com/vi/3kKTKphplc4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/3kKTKphplc4?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=3kKTKphplc4",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU VENDREDI 18  DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-18T09:25:17Z",
+      "episodeDate": "2026-12-18",
+      "durationSec": 1710,
       "parts": [
         {
-          "videoId": "kweIaT08nZ8",
-          "title": "LA REVUE DES GRANDES UNES DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1658,
-          "publishedAt": "2026-12-17T09:25:49Z"
+          "videoId": "3kKTKphplc4",
+          "title": "LA REVUE DES GRANDES UNES DU VENDREDI 18  DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1710,
+          "publishedAt": "2026-12-18T09:25:17Z"
         }
       ]
     },
@@ -347,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "MQOz21VU4oU",
-      "thumbnail": "https://i.ytimg.com/vi/MQOz21VU4oU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/MQOz21VU4oU?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=MQOz21VU4oU",
-      "videoTitle": "LE 20H DU 16 DECEMBRE 2026",
-      "publishedAt": "2026-12-16T19:32:04Z",
-      "episodeDate": "2026-12-16",
-      "durationSec": 1904,
+      "videoId": "FAiqj5-AO6E",
+      "thumbnail": "https://i.ytimg.com/vi/FAiqj5-AO6E/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/FAiqj5-AO6E?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=FAiqj5-AO6E",
+      "videoTitle": "LE 20H  DU 17 DECEMBRE 2026",
+      "publishedAt": "2026-12-17T20:25:17Z",
+      "episodeDate": "2026-12-17",
+      "durationSec": 2146,
       "parts": [
         {
-          "videoId": "MQOz21VU4oU",
-          "title": "LE 20H DU 16 DECEMBRE 2026",
-          "durationSec": 1904,
-          "publishedAt": "2026-12-16T19:32:04Z"
+          "videoId": "FAiqj5-AO6E",
+          "title": "LE 20H  DU 17 DECEMBRE 2026",
+          "durationSec": 2146,
+          "publishedAt": "2026-12-17T20:25:17Z"
         }
       ]
     },
