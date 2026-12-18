@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T14:25:17Z",
-  "checkedAt": "2026-12-18T14:25:17Z",
+  "generatedAt": "2026-12-18T19:08:44Z",
+  "checkedAt": "2026-12-18T19:08:44Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "jVwIBOMv6m0",
-      "thumbnail": "https://i.ytimg.com/vi/jVwIBOMv6m0/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/jVwIBOMv6m0?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=jVwIBOMv6m0",
-      "videoTitle": "JTB 12H DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-17T12:25:49Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 1615,
+      "videoId": "TvV0JVdMveM",
+      "thumbnail": "https://i.ytimg.com/vi/TvV0JVdMveM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/TvV0JVdMveM?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=TvV0JVdMveM",
+      "videoTitle": "JOURNAL BILINGUE DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-18T18:43:44Z",
+      "episodeDate": "2026-12-18",
+      "durationSec": 2178,
       "parts": [
         {
-          "videoId": "jVwIBOMv6m0",
-          "title": "JTB 12H DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1615,
-          "publishedAt": "2026-12-17T12:25:49Z"
+          "videoId": "TvV0JVdMveM",
+          "title": "JOURNAL BILINGUE DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2178,
+          "publishedAt": "2026-12-18T18:43:44Z"
         }
       ]
     },
