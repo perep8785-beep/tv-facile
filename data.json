@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T17:36:20Z",
-  "checkedAt": "2026-12-19T17:36:20Z",
+  "generatedAt": "2026-12-19T20:31:23Z",
+  "checkedAt": "2026-12-19T20:31:23Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -146,13 +146,19 @@
       "videoTitle": "JTB 12H DU SAMEDI 19 DÉCEMBRE 2026 - ÉQUINOXE TV",
       "publishedAt": "2026-12-19T12:01:44Z",
       "episodeDate": "2026-12-19",
-      "durationSec": 2037,
+      "durationSec": 3560,
       "parts": [
         {
           "videoId": "LTjG3lfkBoE",
           "title": "JTB 12H DU SAMEDI 19 DÉCEMBRE 2026 - ÉQUINOXE TV",
           "durationSec": 2037,
           "publishedAt": "2026-12-19T12:01:44Z"
+        },
+        {
+          "videoId": "79ZuZRo-G0M",
+          "title": "20H BILINGUE DU SAMEDI 19 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1523,
+          "publishedAt": "2026-12-19T19:31:23Z"
         }
       ]
     },
@@ -347,20 +353,26 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "SxafJqUD-OM",
-      "thumbnail": "https://i.ytimg.com/vi/SxafJqUD-OM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/SxafJqUD-OM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=SxafJqUD-OM",
-      "videoTitle": "LE 20H00 DU 18 DECEMBRE 2026",
-      "publishedAt": "2026-12-18T20:45:07Z",
-      "episodeDate": "2026-12-18",
-      "durationSec": 3041,
+      "videoId": "nj7VhekY6DY",
+      "thumbnail": "https://i.ytimg.com/vi/nj7VhekY6DY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/nj7VhekY6DY?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=nj7VhekY6DY",
+      "videoTitle": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
+      "publishedAt": "2026-12-19T11:31:23Z",
+      "episodeDate": "2026-12-19",
+      "durationSec": 5309,
       "parts": [
         {
-          "videoId": "SxafJqUD-OM",
-          "title": "LE 20H00 DU 18 DECEMBRE 2026",
-          "durationSec": 3041,
-          "publishedAt": "2026-12-18T20:45:07Z"
+          "videoId": "nj7VhekY6DY",
+          "title": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
+          "durationSec": 3329,
+          "publishedAt": "2026-12-19T11:31:23Z"
+        },
+        {
+          "videoId": "I0HkZZgWFfo",
+          "title": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
+          "durationSec": 1980,
+          "publishedAt": "2026-12-19T19:34:23Z"
         }
       ]
     },
