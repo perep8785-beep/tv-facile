@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T23:32:00Z",
-  "checkedAt": "2026-12-19T23:32:00Z",
+  "generatedAt": "2026-12-20T08:32:47Z",
+  "checkedAt": "2026-12-20T08:32:47Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -360,7 +360,7 @@
       "videoTitle": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
       "publishedAt": "2026-12-19T11:31:23Z",
       "episodeDate": "2026-12-19",
-      "durationSec": 5307,
+      "durationSec": 5310,
       "parts": [
         {
           "videoId": "nj7VhekY6DY",
@@ -371,7 +371,7 @@
         {
           "videoId": "I0HkZZgWFfo",
           "title": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
-          "durationSec": 1980,
+          "durationSec": 1983,
           "publishedAt": "2026-12-19T19:34:23Z"
         }
       ]
