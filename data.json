@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T14:50:00Z",
-  "checkedAt": "2026-12-20T14:50:00Z",
+  "generatedAt": "2026-12-20T22:13:36Z",
+  "checkedAt": "2026-12-20T22:13:36Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,26 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "LTjG3lfkBoE",
-      "thumbnail": "https://i.ytimg.com/vi/LTjG3lfkBoE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/LTjG3lfkBoE?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=LTjG3lfkBoE",
-      "videoTitle": "JTB 12H DU SAMEDI 19 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-19T12:01:44Z",
-      "episodeDate": "2026-12-19",
-      "durationSec": 3560,
+      "videoId": "QvNUu1w4724",
+      "thumbnail": "https://i.ytimg.com/vi/QvNUu1w4724/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QvNUu1w4724?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=QvNUu1w4724",
+      "videoTitle": "20H BILINGUE DU DIMANCHE 20 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-20T20:13:36Z",
+      "episodeDate": "2026-12-20",
+      "durationSec": 1732,
       "parts": [
         {
-          "videoId": "LTjG3lfkBoE",
-          "title": "JTB 12H DU SAMEDI 19 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2037,
-          "publishedAt": "2026-12-19T12:01:44Z"
-        },
-        {
-          "videoId": "79ZuZRo-G0M",
-          "title": "20H BILINGUE DU SAMEDI 19 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1523,
-          "publishedAt": "2026-12-19T19:31:23Z"
+          "videoId": "QvNUu1w4724",
+          "title": "20H BILINGUE DU DIMANCHE 20 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1732,
+          "publishedAt": "2026-12-20T20:13:36Z"
         }
       ]
     },
@@ -353,26 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "nj7VhekY6DY",
-      "thumbnail": "https://i.ytimg.com/vi/nj7VhekY6DY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/nj7VhekY6DY?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=nj7VhekY6DY",
-      "videoTitle": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
-      "publishedAt": "2026-12-19T11:31:23Z",
-      "episodeDate": "2026-12-19",
-      "durationSec": 5216,
+      "videoId": "im4hz-_lVeQ",
+      "thumbnail": "https://i.ytimg.com/vi/im4hz-_lVeQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/im4hz-_lVeQ?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=im4hz-_lVeQ",
+      "videoTitle": "LE 20H BILINGUE DU 20 DECEMBRE 2026",
+      "publishedAt": "2026-12-20T20:13:36Z",
+      "episodeDate": "2026-12-20",
+      "durationSec": 1795,
       "parts": [
         {
-          "videoId": "nj7VhekY6DY",
-          "title": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
-          "durationSec": 3233,
-          "publishedAt": "2026-12-19T11:31:23Z"
-        },
-        {
-          "videoId": "I0HkZZgWFfo",
-          "title": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
-          "durationSec": 1983,
-          "publishedAt": "2026-12-19T19:34:23Z"
+          "videoId": "im4hz-_lVeQ",
+          "title": "LE 20H BILINGUE DU 20 DECEMBRE 2026",
+          "durationSec": 1795,
+          "publishedAt": "2026-12-20T20:13:36Z"
         }
       ]
     },
