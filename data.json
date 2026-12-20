@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T08:32:47Z",
-  "checkedAt": "2026-12-20T08:32:47Z",
+  "generatedAt": "2026-12-20T14:50:00Z",
+  "checkedAt": "2026-12-20T14:50:00Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -171,20 +171,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "hoy-kWqo0C4",
-      "thumbnail": "https://i.ytimg.com/vi/hoy-kWqo0C4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/hoy-kWqo0C4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=hoy-kWqo0C4",
-      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-13T13:22:52Z",
-      "episodeDate": "2026-12-13",
-      "durationSec": 6937,
+      "videoId": "sNxS206zO_E",
+      "thumbnail": "https://i.ytimg.com/vi/sNxS206zO_E/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sNxS206zO_E?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=sNxS206zO_E",
+      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 20 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-20T13:50:00Z",
+      "episodeDate": "2026-12-20",
+      "durationSec": 6859,
       "parts": [
         {
-          "videoId": "hoy-kWqo0C4",
-          "title": "DROIT DE RÉPONSE DU DIMANCHE 13 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 6937,
-          "publishedAt": "2026-12-13T13:22:52Z"
+          "videoId": "sNxS206zO_E",
+          "title": "DROIT DE RÉPONSE DU DIMANCHE 20 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 6859,
+          "publishedAt": "2026-12-20T13:50:00Z"
         }
       ]
     },
@@ -360,12 +360,12 @@
       "videoTitle": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
       "publishedAt": "2026-12-19T11:31:23Z",
       "episodeDate": "2026-12-19",
-      "durationSec": 5310,
+      "durationSec": 5216,
       "parts": [
         {
           "videoId": "nj7VhekY6DY",
           "title": "LE 20H BILINGUE DU 19 DECEMBRE 2026",
-          "durationSec": 3327,
+          "durationSec": 3233,
           "publishedAt": "2026-12-19T11:31:23Z"
         },
         {
@@ -385,20 +385,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "etFsVBlk-d4",
-      "thumbnail": "https://i.ytimg.com/vi/etFsVBlk-d4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/etFsVBlk-d4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=etFsVBlk-d4",
+      "videoId": "2pqEg5pdvLU",
+      "thumbnail": "https://i.ytimg.com/vi/2pqEg5pdvLU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2pqEg5pdvLU?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=2pqEg5pdvLU",
       "videoTitle": "CLUB D'ÉLITES",
-      "publishedAt": "2026-12-13T14:22:52Z",
-      "episodeDate": "2026-12-13",
-      "durationSec": 12212,
+      "publishedAt": "2026-12-20T13:50:00Z",
+      "episodeDate": "2026-12-20",
+      "durationSec": 10991,
       "parts": [
         {
-          "videoId": "etFsVBlk-d4",
+          "videoId": "2pqEg5pdvLU",
           "title": "CLUB D'ÉLITES",
-          "durationSec": 12212,
-          "publishedAt": "2026-12-13T14:22:52Z"
+          "durationSec": 10991,
+          "publishedAt": "2026-12-20T13:50:00Z"
         }
       ]
     }
