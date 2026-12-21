@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T07:35:04Z",
-  "checkedAt": "2026-12-21T07:35:04Z",
+  "generatedAt": "2026-12-21T17:13:03Z",
+  "checkedAt": "2026-12-21T17:13:03Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "rFsdz1hJv4M",
-      "thumbnail": "https://i.ytimg.com/vi/rFsdz1hJv4M/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/rFsdz1hJv4M?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=rFsdz1hJv4M",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-18T10:25:17Z",
-      "episodeDate": "2026-12-18",
-      "durationSec": 2911,
+      "videoId": "rzX5VHqLHBI",
+      "thumbnail": "https://i.ytimg.com/vi/rzX5VHqLHBI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rzX5VHqLHBI?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=rzX5VHqLHBI",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU LUNDI 21 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-21T11:13:03Z",
+      "episodeDate": "2026-12-21",
+      "durationSec": 3062,
       "parts": [
         {
-          "videoId": "rFsdz1hJv4M",
-          "title": "10 12 LE ZÉNITH PART1 DU VENDREDI 18 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2911,
-          "publishedAt": "2026-12-18T10:25:17Z"
+          "videoId": "rzX5VHqLHBI",
+          "title": "10 12 LE ZÉNITH PART1 DU LUNDI 21 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3062,
+          "publishedAt": "2026-12-21T11:13:03Z"
         }
       ]
     },
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "3kKTKphplc4",
-      "thumbnail": "https://i.ytimg.com/vi/3kKTKphplc4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/3kKTKphplc4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=3kKTKphplc4",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU VENDREDI 18  DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-18T09:25:17Z",
-      "episodeDate": "2026-12-18",
-      "durationSec": 1710,
+      "videoId": "RUpMBdR7dj0",
+      "thumbnail": "https://i.ytimg.com/vi/RUpMBdR7dj0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RUpMBdR7dj0?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=RUpMBdR7dj0",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU LUNDI 21  DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-21T09:13:03Z",
+      "episodeDate": "2026-12-21",
+      "durationSec": 1683,
       "parts": [
         {
-          "videoId": "3kKTKphplc4",
-          "title": "LA REVUE DES GRANDES UNES DU VENDREDI 18  DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1710,
-          "publishedAt": "2026-12-18T09:25:17Z"
+          "videoId": "RUpMBdR7dj0",
+          "title": "LA REVUE DES GRANDES UNES DU LUNDI 21  DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1683,
+          "publishedAt": "2026-12-21T09:13:03Z"
         }
       ]
     },
@@ -320,21 +320,21 @@
       "spoken": "Canal Presse",
       "freq": "weekly",
       "found": true,
-      "status": "preserved",
-      "videoId": "9lGzLRqopcM",
-      "thumbnail": "https://i.ytimg.com/vi/9lGzLRqopcM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/9lGzLRqopcM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=9lGzLRqopcM",
-      "videoTitle": "CANAL PRESSE 01/11/2026:\"Jeux et Enjeux de la suspension du FSNC sur les législatives et municipales",
-      "publishedAt": "2026-11-01T16:10:17Z",
-      "episodeDate": "2026-11-01",
-      "durationSec": 8044,
+      "status": "found",
+      "videoId": "5_hnwz1nSqo",
+      "thumbnail": "https://i.ytimg.com/vi/5_hnwz1nSqo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5_hnwz1nSqo?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=5_hnwz1nSqo",
+      "videoTitle": "CANAL PRESSE du 20/12/2026 : \" LEGISLATIVES ET MUNICIPALES : Quelle opposition face au RDPC ? \"",
+      "publishedAt": "2026-12-21T13:13:03Z",
+      "episodeDate": "2026-12-20",
+      "durationSec": 7664,
       "parts": [
         {
-          "videoId": "9lGzLRqopcM",
-          "title": "CANAL PRESSE 01/11/2026:\"Jeux et Enjeux de la suspension du FSNC sur les législatives et municipales",
-          "durationSec": 8044,
-          "publishedAt": "2026-11-01T16:10:17Z"
+          "videoId": "5_hnwz1nSqo",
+          "title": "CANAL PRESSE du 20/12/2026 : \" LEGISLATIVES ET MUNICIPALES : Quelle opposition face au RDPC ? \"",
+          "durationSec": 7664,
+          "publishedAt": "2026-12-21T13:13:03Z"
         }
       ]
     },
