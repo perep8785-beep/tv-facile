@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T18:16:35Z",
-  "checkedAt": "2026-12-22T18:16:35Z",
+  "generatedAt": "2026-12-22T23:25:43Z",
+  "checkedAt": "2026-12-22T23:25:43Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -113,20 +113,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "v3fXGKlaBfk",
-      "thumbnail": "https://i.ytimg.com/vi/v3fXGKlaBfk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/v3fXGKlaBfk?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=v3fXGKlaBfk",
-      "videoTitle": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-17T20:48:03Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 3277,
+      "videoId": "wl30XEa7Bhk",
+      "thumbnail": "https://i.ytimg.com/vi/wl30XEa7Bhk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wl30XEa7Bhk?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=wl30XEa7Bhk",
+      "videoTitle": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU MARDI 22 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-22T20:25:43Z",
+      "episodeDate": "2026-12-22",
+      "durationSec": 3380,
       "parts": [
         {
-          "videoId": "v3fXGKlaBfk",
-          "title": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3277,
-          "publishedAt": "2026-12-17T20:48:03Z"
+          "videoId": "wl30XEa7Bhk",
+          "title": "JOURNAL 20H ET DÉBRIEF JOURNAL 20H DU MARDI 22 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3380,
+          "publishedAt": "2026-12-22T20:25:43Z"
         }
       ]
     },
@@ -191,20 +191,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "nSmyHUicby4",
-      "thumbnail": "https://i.ytimg.com/vi/nSmyHUicby4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/nSmyHUicby4?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=nSmyHUicby4",
-      "videoTitle": "ÉQUINOXE SOIR DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-17T18:53:30Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 2815,
+      "videoId": "tpX4Ll8DN8c",
+      "thumbnail": "https://i.ytimg.com/vi/tpX4Ll8DN8c/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/tpX4Ll8DN8c?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=tpX4Ll8DN8c",
+      "videoTitle": "ÉQUINOXE SOIR \"Composante sociologique...enfin un contenu?\" - EQUINOXE TV",
+      "publishedAt": "2026-12-22T19:25:43Z",
+      "episodeDate": "2026-12-22",
+      "durationSec": 2631,
       "parts": [
         {
-          "videoId": "nSmyHUicby4",
-          "title": "ÉQUINOXE SOIR DU JEUDI 17 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2815,
-          "publishedAt": "2026-12-17T18:53:30Z"
+          "videoId": "tpX4Ll8DN8c",
+          "title": "ÉQUINOXE SOIR \"Composante sociologique...enfin un contenu?\" - EQUINOXE TV",
+          "durationSec": 2631,
+          "publishedAt": "2026-12-22T19:25:43Z"
         }
       ]
     },
@@ -268,21 +268,21 @@
       "spoken": "Le journal de Canal 2",
       "freq": "daily",
       "found": true,
-      "status": "preserved",
-      "videoId": "YIuG6cRzpb8",
-      "thumbnail": "https://i.ytimg.com/vi/YIuG6cRzpb8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/YIuG6cRzpb8?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=YIuG6cRzpb8",
-      "videoTitle": "LE JOURNAL  20h00 du Samedi 31/10/2026 - Canal 2 international",
-      "publishedAt": "2026-10-31T17:12:27Z",
-      "episodeDate": "2026-10-31",
-      "durationSec": 1574,
+      "status": "found",
+      "videoId": "gAJEor-aEOw",
+      "thumbnail": "https://i.ytimg.com/vi/gAJEor-aEOw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/gAJEor-aEOw?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=gAJEor-aEOw",
+      "videoTitle": "LE JOURNAL  19h50 du Mardi 22/12/2026 - Canal 2 international",
+      "publishedAt": "2026-12-22T20:25:43Z",
+      "episodeDate": "2026-12-22",
+      "durationSec": 2660,
       "parts": [
         {
-          "videoId": "YIuG6cRzpb8",
-          "title": "LE JOURNAL  20h00 du Samedi 31/10/2026 - Canal 2 international",
-          "durationSec": 1574,
-          "publishedAt": "2026-10-31T17:12:27Z"
+          "videoId": "gAJEor-aEOw",
+          "title": "LE JOURNAL  19h50 du Mardi 22/12/2026 - Canal 2 international",
+          "durationSec": 2660,
+          "publishedAt": "2026-12-22T20:25:43Z"
         }
       ]
     },
@@ -347,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "im4hz-_lVeQ",
-      "thumbnail": "https://i.ytimg.com/vi/im4hz-_lVeQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/im4hz-_lVeQ?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=im4hz-_lVeQ",
-      "videoTitle": "LE 20H BILINGUE DU 20 DECEMBRE 2026",
-      "publishedAt": "2026-12-20T20:13:36Z",
-      "episodeDate": "2026-12-20",
-      "durationSec": 1806,
+      "videoId": "duYlJDaTZdk",
+      "thumbnail": "https://i.ytimg.com/vi/duYlJDaTZdk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/duYlJDaTZdk?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=duYlJDaTZdk",
+      "videoTitle": "LE 20H00 DU 22 DECEMBRE 2026",
+      "publishedAt": "2026-12-22T20:25:43Z",
+      "episodeDate": "2026-12-22",
+      "durationSec": 2553,
       "parts": [
         {
-          "videoId": "im4hz-_lVeQ",
-          "title": "LE 20H BILINGUE DU 20 DECEMBRE 2026",
-          "durationSec": 1806,
-          "publishedAt": "2026-12-20T20:13:36Z"
+          "videoId": "duYlJDaTZdk",
+          "title": "LE 20H00 DU 22 DECEMBRE 2026",
+          "durationSec": 2553,
+          "publishedAt": "2026-12-22T20:25:43Z"
         }
       ]
     },
