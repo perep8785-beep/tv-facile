@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T11:39:55Z",
-  "checkedAt": "2026-12-22T11:39:55Z",
+  "generatedAt": "2026-12-22T18:16:35Z",
+  "checkedAt": "2026-12-22T18:16:35Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -217,20 +217,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "2rJp-R1wGn8",
-      "thumbnail": "https://i.ytimg.com/vi/2rJp-R1wGn8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/2rJp-R1wGn8?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=2rJp-R1wGn8",
-      "videoTitle": "PIDGIN NEWS THURSDAY DECEMBER 17, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-12-17T13:25:49Z",
-      "episodeDate": "2026-12-17",
-      "durationSec": 1489,
+      "videoId": "QrVOvGd085E",
+      "thumbnail": "https://i.ytimg.com/vi/QrVOvGd085E/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QrVOvGd085E?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=QrVOvGd085E",
+      "videoTitle": "PIDGIN NEWS TUESDAY DECEMBER 22, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-22T13:16:35Z",
+      "episodeDate": "2026-12-22",
+      "durationSec": 1746,
       "parts": [
         {
-          "videoId": "2rJp-R1wGn8",
-          "title": "PIDGIN NEWS THURSDAY DECEMBER 17, 2026 - EQUINOXE TV",
-          "durationSec": 1489,
-          "publishedAt": "2026-12-17T13:25:49Z"
+          "videoId": "QrVOvGd085E",
+          "title": "PIDGIN NEWS TUESDAY DECEMBER 22, 2026 - EQUINOXE TV",
+          "durationSec": 1746,
+          "publishedAt": "2026-12-22T13:16:35Z"
         }
       ]
     },
