@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T23:25:43Z",
-  "checkedAt": "2026-12-22T23:25:43Z",
+  "generatedAt": "2026-12-23T10:43:04Z",
+  "checkedAt": "2026-12-23T10:43:04Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -35,20 +35,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "rzX5VHqLHBI",
-      "thumbnail": "https://i.ytimg.com/vi/rzX5VHqLHBI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/rzX5VHqLHBI?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=rzX5VHqLHBI",
-      "videoTitle": "10 12 LE ZÉNITH PART1 DU LUNDI 21 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-21T11:13:03Z",
-      "episodeDate": "2026-12-21",
-      "durationSec": 3062,
+      "videoId": "b5TQero-q3I",
+      "thumbnail": "https://i.ytimg.com/vi/b5TQero-q3I/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/b5TQero-q3I?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=b5TQero-q3I",
+      "videoTitle": "10 12 LE ZÉNITH PART1 DU MERCREDI 23  DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-23T09:59:04Z",
+      "episodeDate": "2026-12-23",
+      "durationSec": 2562,
       "parts": [
         {
-          "videoId": "rzX5VHqLHBI",
-          "title": "10 12 LE ZÉNITH PART1 DU LUNDI 21 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3062,
-          "publishedAt": "2026-12-21T11:13:03Z"
+          "videoId": "b5TQero-q3I",
+          "title": "10 12 LE ZÉNITH PART1 DU MERCREDI 23  DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2562,
+          "publishedAt": "2026-12-23T09:59:04Z"
         }
       ]
     },
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "D0Vdca6vRfE",
-      "thumbnail": "https://i.ytimg.com/vi/D0Vdca6vRfE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/D0Vdca6vRfE?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=D0Vdca6vRfE",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU MARDI 22  DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-22T09:39:55Z",
-      "episodeDate": "2026-12-22",
-      "durationSec": 1946,
+      "videoId": "UJPVZBlvdl0",
+      "thumbnail": "https://i.ytimg.com/vi/UJPVZBlvdl0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UJPVZBlvdl0?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=UJPVZBlvdl0",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU MERCREDI 23  DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-23T09:43:04Z",
+      "episodeDate": "2026-12-23",
+      "durationSec": 1781,
       "parts": [
         {
-          "videoId": "D0Vdca6vRfE",
-          "title": "LA REVUE DES GRANDES UNES DU MARDI 22  DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1946,
-          "publishedAt": "2026-12-22T09:39:55Z"
+          "videoId": "UJPVZBlvdl0",
+          "title": "LA REVUE DES GRANDES UNES DU MERCREDI 23  DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1781,
+          "publishedAt": "2026-12-23T09:43:04Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H00 DU 22 DECEMBRE 2026",
       "publishedAt": "2026-12-22T20:25:43Z",
       "episodeDate": "2026-12-22",
-      "durationSec": 2553,
+      "durationSec": 2551,
       "parts": [
         {
           "videoId": "duYlJDaTZdk",
           "title": "LE 20H00 DU 22 DECEMBRE 2026",
-          "durationSec": 2553,
+          "durationSec": 2551,
           "publishedAt": "2026-12-22T20:25:43Z"
         }
       ]
