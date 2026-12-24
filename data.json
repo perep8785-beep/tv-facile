@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T22:12:46Z",
-  "checkedAt": "2026-12-23T22:12:46Z",
+  "generatedAt": "2026-12-24T09:22:33Z",
+  "checkedAt": "2026-12-24T09:22:33Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -87,20 +87,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "UJPVZBlvdl0",
-      "thumbnail": "https://i.ytimg.com/vi/UJPVZBlvdl0/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/UJPVZBlvdl0?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=UJPVZBlvdl0",
-      "videoTitle": "LA REVUE DES GRANDES UNES DU MERCREDI 23  DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-23T09:43:04Z",
-      "episodeDate": "2026-12-23",
-      "durationSec": 1781,
+      "videoId": "w1A0OoF_WKk",
+      "thumbnail": "https://i.ytimg.com/vi/w1A0OoF_WKk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/w1A0OoF_WKk?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=w1A0OoF_WKk",
+      "videoTitle": "LA REVUE DES GRANDES UNES DU JEUDI 24 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-24T08:57:33Z",
+      "episodeDate": "2026-12-24",
+      "durationSec": 2007,
       "parts": [
         {
-          "videoId": "UJPVZBlvdl0",
-          "title": "LA REVUE DES GRANDES UNES DU MERCREDI 23  DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1781,
-          "publishedAt": "2026-12-23T09:43:04Z"
+          "videoId": "w1A0OoF_WKk",
+          "title": "LA REVUE DES GRANDES UNES DU JEUDI 24 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2007,
+          "publishedAt": "2026-12-24T08:57:33Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H DU 23 DECEMBRE 2026",
       "publishedAt": "2026-12-23T20:12:46Z",
       "episodeDate": "2026-12-23",
-      "durationSec": 2440,
+      "durationSec": 2438,
       "parts": [
         {
           "videoId": "Rddj6GXrLHI",
           "title": "LE 20H DU 23 DECEMBRE 2026",
-          "durationSec": 2440,
+          "durationSec": 2438,
           "publishedAt": "2026-12-23T20:12:46Z"
         }
       ]
