@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T15:55:12Z",
-  "checkedAt": "2026-12-25T15:55:12Z",
+  "generatedAt": "2026-12-25T21:03:05Z",
+  "checkedAt": "2026-12-25T21:03:05Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "dDnOTv_kzYM",
-      "thumbnail": "https://i.ytimg.com/vi/dDnOTv_kzYM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/dDnOTv_kzYM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=dDnOTv_kzYM",
-      "videoTitle": "JTB 12H DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-25T11:55:12Z",
+      "videoId": "gfdMVsTIiGI",
+      "thumbnail": "https://i.ytimg.com/vi/gfdMVsTIiGI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/gfdMVsTIiGI?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=gfdMVsTIiGI",
+      "videoTitle": "20H BILINGUE DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-25T20:03:05Z",
       "episodeDate": "2026-12-25",
-      "durationSec": 1493,
+      "durationSec": 2612,
       "parts": [
         {
-          "videoId": "dDnOTv_kzYM",
-          "title": "JTB 12H DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1493,
-          "publishedAt": "2026-12-25T11:55:12Z"
+          "videoId": "gfdMVsTIiGI",
+          "title": "20H BILINGUE DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 2612,
+          "publishedAt": "2026-12-25T20:03:05Z"
         }
       ]
     },
