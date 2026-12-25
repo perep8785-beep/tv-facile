@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T08:28:51Z",
-  "checkedAt": "2026-12-25T08:28:51Z",
+  "generatedAt": "2026-12-25T15:55:12Z",
+  "checkedAt": "2026-12-25T15:55:12Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "oEpg410mXdU",
-      "thumbnail": "https://i.ytimg.com/vi/oEpg410mXdU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/oEpg410mXdU?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=oEpg410mXdU",
-      "videoTitle": "JTB 12H DU JEUDI 24 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-24T11:41:50Z",
-      "episodeDate": "2026-12-24",
-      "durationSec": 1295,
+      "videoId": "dDnOTv_kzYM",
+      "thumbnail": "https://i.ytimg.com/vi/dDnOTv_kzYM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/dDnOTv_kzYM?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=dDnOTv_kzYM",
+      "videoTitle": "JTB 12H DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-25T11:55:12Z",
+      "episodeDate": "2026-12-25",
+      "durationSec": 1493,
       "parts": [
         {
-          "videoId": "oEpg410mXdU",
-          "title": "JTB 12H DU JEUDI 24 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1295,
-          "publishedAt": "2026-12-24T11:41:50Z"
+          "videoId": "dDnOTv_kzYM",
+          "title": "JTB 12H DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1493,
+          "publishedAt": "2026-12-25T11:55:12Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H DU 24 DECEMBRE 2026",
       "publishedAt": "2026-12-24T20:34:23Z",
       "episodeDate": "2026-12-24",
-      "durationSec": 2719,
+      "durationSec": 2663,
       "parts": [
         {
           "videoId": "v3gmQWJr5HM",
           "title": "LE 20H DU 24 DECEMBRE 2026",
-          "durationSec": 2719,
+          "durationSec": 2663,
           "publishedAt": "2026-12-24T20:34:23Z"
         }
       ]
