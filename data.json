@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T21:03:05Z",
-  "checkedAt": "2026-12-26T07:14:38Z",
+  "generatedAt": "2026-12-26T14:13:35Z",
+  "checkedAt": "2026-12-26T14:13:35Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "gfdMVsTIiGI",
-      "thumbnail": "https://i.ytimg.com/vi/gfdMVsTIiGI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/gfdMVsTIiGI?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=gfdMVsTIiGI",
-      "videoTitle": "20H BILINGUE DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-25T20:03:05Z",
-      "episodeDate": "2026-12-25",
-      "durationSec": 2612,
+      "videoId": "GZ21XXYIix8",
+      "thumbnail": "https://i.ytimg.com/vi/GZ21XXYIix8/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/GZ21XXYIix8?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=GZ21XXYIix8",
+      "videoTitle": "JTB 12H DU SAMEDI 26 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-26T12:13:35Z",
+      "episodeDate": "2026-12-26",
+      "durationSec": 1716,
       "parts": [
         {
-          "videoId": "gfdMVsTIiGI",
-          "title": "20H BILINGUE DU VENDREDI 25 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 2612,
-          "publishedAt": "2026-12-25T20:03:05Z"
+          "videoId": "GZ21XXYIix8",
+          "title": "JTB 12H DU SAMEDI 26 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1716,
+          "publishedAt": "2026-12-26T12:13:35Z"
         }
       ]
     },
@@ -243,20 +243,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "DQcyiJAG3MA",
-      "thumbnail": "https://i.ytimg.com/vi/DQcyiJAG3MA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/DQcyiJAG3MA?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=DQcyiJAG3MA",
-      "videoTitle": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 19, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-12-19T12:51:44Z",
-      "episodeDate": "2026-12-19",
-      "durationSec": 3567,
+      "videoId": "gp__io-ztt0",
+      "thumbnail": "https://i.ytimg.com/vi/gp__io-ztt0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/gp__io-ztt0?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=gp__io-ztt0",
+      "videoTitle": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 26, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-26T13:13:35Z",
+      "episodeDate": "2026-12-26",
+      "durationSec": 3643,
       "parts": [
         {
-          "videoId": "DQcyiJAG3MA",
-          "title": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 19, 2026 - EQUINOXE TV",
-          "durationSec": 3567,
-          "publishedAt": "2026-12-19T12:51:44Z"
+          "videoId": "gp__io-ztt0",
+          "title": "PIDGIN NEWS DEBATE SATURDAY DECEMBER 26, 2026 - EQUINOXE TV",
+          "durationSec": 3643,
+          "publishedAt": "2026-12-26T13:13:35Z"
         }
       ]
     },
