@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T14:13:35Z",
-  "checkedAt": "2026-12-26T14:13:35Z",
+  "generatedAt": "2026-12-26T22:35:43Z",
+  "checkedAt": "2026-12-26T22:35:43Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "GZ21XXYIix8",
-      "thumbnail": "https://i.ytimg.com/vi/GZ21XXYIix8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/GZ21XXYIix8?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=GZ21XXYIix8",
-      "videoTitle": "JTB 12H DU SAMEDI 26 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-26T12:13:35Z",
+      "videoId": "dHx9aoSFGbs",
+      "thumbnail": "https://i.ytimg.com/vi/dHx9aoSFGbs/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/dHx9aoSFGbs?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=dHx9aoSFGbs",
+      "videoTitle": "20H BILINGUE DU SAMEDI 26 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-26T19:35:43Z",
       "episodeDate": "2026-12-26",
-      "durationSec": 1716,
+      "durationSec": 1792,
       "parts": [
         {
-          "videoId": "GZ21XXYIix8",
-          "title": "JTB 12H DU SAMEDI 26 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1716,
-          "publishedAt": "2026-12-26T12:13:35Z"
+          "videoId": "dHx9aoSFGbs",
+          "title": "20H BILINGUE DU SAMEDI 26 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1792,
+          "publishedAt": "2026-12-26T19:35:43Z"
         }
       ]
     },
