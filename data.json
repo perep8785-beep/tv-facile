@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T22:35:43Z",
-  "checkedAt": "2026-12-27T08:04:45Z",
+  "generatedAt": "2026-12-27T15:18:06Z",
+  "checkedAt": "2026-12-27T15:18:06Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -165,20 +165,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "sNxS206zO_E",
-      "thumbnail": "https://i.ytimg.com/vi/sNxS206zO_E/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/sNxS206zO_E?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=sNxS206zO_E",
-      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 20 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-20T13:50:00Z",
-      "episodeDate": "2026-12-20",
-      "durationSec": 6859,
+      "videoId": "CK8-bsUzyfU",
+      "thumbnail": "https://i.ytimg.com/vi/CK8-bsUzyfU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CK8-bsUzyfU?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=CK8-bsUzyfU",
+      "videoTitle": "DROIT DE RÉPONSE DU DIMANCHE 27 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-27T13:18:06Z",
+      "episodeDate": "2026-12-27",
+      "durationSec": 6729,
       "parts": [
         {
-          "videoId": "sNxS206zO_E",
-          "title": "DROIT DE RÉPONSE DU DIMANCHE 20 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 6859,
-          "publishedAt": "2026-12-20T13:50:00Z"
+          "videoId": "CK8-bsUzyfU",
+          "title": "DROIT DE RÉPONSE DU DIMANCHE 27 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 6729,
+          "publishedAt": "2026-12-27T13:18:06Z"
         }
       ]
     },
@@ -269,20 +269,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "IWR0BC29gTA",
-      "thumbnail": "https://i.ytimg.com/vi/IWR0BC29gTA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/IWR0BC29gTA?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=IWR0BC29gTA",
-      "videoTitle": "LE JOURNAL  19h50 du Jeudi 24/12/2026 - Canal 2 international",
-      "publishedAt": "2026-12-24T19:34:23Z",
-      "episodeDate": "2026-12-24",
-      "durationSec": 2546,
+      "videoId": "qauunhdNLkY",
+      "thumbnail": "https://i.ytimg.com/vi/qauunhdNLkY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/qauunhdNLkY?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=qauunhdNLkY",
+      "videoTitle": "LE JOURNAL  19h50 du Vendredi 25/12/2026 - Canal 2 international",
+      "publishedAt": "2026-12-27T11:18:06Z",
+      "episodeDate": "2026-12-25",
+      "durationSec": 2281,
       "parts": [
         {
-          "videoId": "IWR0BC29gTA",
-          "title": "LE JOURNAL  19h50 du Jeudi 24/12/2026 - Canal 2 international",
-          "durationSec": 2546,
-          "publishedAt": "2026-12-24T19:34:23Z"
+          "videoId": "qauunhdNLkY",
+          "title": "LE JOURNAL  19h50 du Vendredi 25/12/2026 - Canal 2 international",
+          "durationSec": 2281,
+          "publishedAt": "2026-12-27T11:18:06Z"
         }
       ]
     },
@@ -321,20 +321,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "5_hnwz1nSqo",
-      "thumbnail": "https://i.ytimg.com/vi/5_hnwz1nSqo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/5_hnwz1nSqo?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=5_hnwz1nSqo",
-      "videoTitle": "CANAL PRESSE du 20/12/2026 : \" LEGISLATIVES ET MUNICIPALES : Quelle opposition face au RDPC ? \"",
-      "publishedAt": "2026-12-21T13:13:03Z",
-      "episodeDate": "2026-12-20",
-      "durationSec": 7664,
+      "videoId": "7fufqU2moWA",
+      "thumbnail": "https://i.ytimg.com/vi/7fufqU2moWA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7fufqU2moWA?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=7fufqU2moWA",
+      "videoTitle": "CANAL PRESSE du 27/12/2026: \" CONTENTIEUX PREELECTORAL : Les verdicts des juges et leurs enjeux …\"",
+      "publishedAt": "2026-12-27T13:18:06Z",
+      "episodeDate": "2026-12-27",
+      "durationSec": 8933,
       "parts": [
         {
-          "videoId": "5_hnwz1nSqo",
-          "title": "CANAL PRESSE du 20/12/2026 : \" LEGISLATIVES ET MUNICIPALES : Quelle opposition face au RDPC ? \"",
-          "durationSec": 7664,
-          "publishedAt": "2026-12-21T13:13:03Z"
+          "videoId": "7fufqU2moWA",
+          "title": "CANAL PRESSE du 27/12/2026: \" CONTENTIEUX PREELECTORAL : Les verdicts des juges et leurs enjeux …\"",
+          "durationSec": 8933,
+          "publishedAt": "2026-12-27T13:18:06Z"
         }
       ]
     },
@@ -373,20 +373,20 @@
       "freq": "weekly",
       "found": true,
       "status": "found",
-      "videoId": "2pqEg5pdvLU",
-      "thumbnail": "https://i.ytimg.com/vi/2pqEg5pdvLU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/2pqEg5pdvLU?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=2pqEg5pdvLU",
+      "videoId": "pRmnMB4YT1U",
+      "thumbnail": "https://i.ytimg.com/vi/pRmnMB4YT1U/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/pRmnMB4YT1U?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=pRmnMB4YT1U",
       "videoTitle": "CLUB D'ÉLITES",
-      "publishedAt": "2026-12-20T13:50:00Z",
-      "episodeDate": "2026-12-20",
-      "durationSec": 10991,
+      "publishedAt": "2026-12-27T14:18:06Z",
+      "episodeDate": "2026-12-27",
+      "durationSec": 12930,
       "parts": [
         {
-          "videoId": "2pqEg5pdvLU",
+          "videoId": "pRmnMB4YT1U",
           "title": "CLUB D'ÉLITES",
-          "durationSec": 10991,
-          "publishedAt": "2026-12-20T13:50:00Z"
+          "durationSec": 12930,
+          "publishedAt": "2026-12-27T14:18:06Z"
         }
       ]
     }
