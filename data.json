@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-30T22:17:09Z",
-  "checkedAt": "2026-12-30T22:17:09Z",
+  "generatedAt": "2026-12-31T02:53:14Z",
+  "checkedAt": "2026-12-31T02:53:14Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -191,20 +191,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "CMWuNFK3_oE",
-      "thumbnail": "https://i.ytimg.com/vi/CMWuNFK3_oE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CMWuNFK3_oE?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=CMWuNFK3_oE",
-      "videoTitle": "ÉQUINOXE SOIR \"Contentieux pré-électoral  Municipales 2027: La Cour Suprême comme ultime recours.\"",
-      "publishedAt": "2026-12-30T19:17:09Z",
+      "videoId": "SngQUCrKogQ",
+      "thumbnail": "https://i.ytimg.com/vi/SngQUCrKogQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SngQUCrKogQ?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=SngQUCrKogQ",
+      "videoTitle": "ÉQUINOXE SOIR \"Spectacles vivants au Cameroun: Pourquoi l’organisation fait-elle toujours problème?\"",
+      "publishedAt": "2026-12-30T02:53:14Z",
       "episodeDate": "2026-12-30",
-      "durationSec": 2841,
+      "durationSec": 2870,
       "parts": [
         {
-          "videoId": "CMWuNFK3_oE",
-          "title": "ÉQUINOXE SOIR \"Contentieux pré-électoral  Municipales 2027: La Cour Suprême comme ultime recours.\"",
-          "durationSec": 2841,
-          "publishedAt": "2026-12-30T19:17:09Z"
+          "videoId": "SngQUCrKogQ",
+          "title": "ÉQUINOXE SOIR \"Spectacles vivants au Cameroun: Pourquoi l’organisation fait-elle toujours problème?\"",
+          "durationSec": 2870,
+          "publishedAt": "2026-12-30T02:53:14Z"
         }
       ]
     },
