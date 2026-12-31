@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T10:05:10Z",
-  "checkedAt": "2026-12-31T10:05:10Z",
+  "generatedAt": "2026-12-31T17:52:21Z",
+  "checkedAt": "2026-12-31T17:52:21Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -61,20 +61,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "CoOearPpr_Y",
-      "thumbnail": "https://i.ytimg.com/vi/CoOearPpr_Y/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CoOearPpr_Y?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=CoOearPpr_Y",
-      "videoTitle": "10 12 LE ZÉNITH PART2 DU MERCREDI 30 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-30T11:22:01Z",
-      "episodeDate": "2026-12-30",
-      "durationSec": 3086,
+      "videoId": "v4TIC80QaVw",
+      "thumbnail": "https://i.ytimg.com/vi/v4TIC80QaVw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/v4TIC80QaVw?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=v4TIC80QaVw",
+      "videoTitle": "10 12 LE ZÉNITH PART2 DU JEUDI 31 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-31T11:52:21Z",
+      "episodeDate": "2026-12-31",
+      "durationSec": 3563,
       "parts": [
         {
-          "videoId": "CoOearPpr_Y",
-          "title": "10 12 LE ZÉNITH PART2 DU MERCREDI 30 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 3086,
-          "publishedAt": "2026-12-30T11:22:01Z"
+          "videoId": "v4TIC80QaVw",
+          "title": "10 12 LE ZÉNITH PART2 DU JEUDI 31 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 3563,
+          "publishedAt": "2026-12-31T11:52:21Z"
         }
       ]
     },
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "toRj1-cl0Kk",
-      "thumbnail": "https://i.ytimg.com/vi/toRj1-cl0Kk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/toRj1-cl0Kk?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=toRj1-cl0Kk",
-      "videoTitle": "JTB 12H DU MERCREDI 30 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-30T12:22:01Z",
-      "episodeDate": "2026-12-30",
-      "durationSec": 1721,
+      "videoId": "XAzA6fe44Lo",
+      "thumbnail": "https://i.ytimg.com/vi/XAzA6fe44Lo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/XAzA6fe44Lo?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=XAzA6fe44Lo",
+      "videoTitle": "JTB 12H DU JEUDI 31 DÉCEMBRE 2026 - ÉQUINOXE TV",
+      "publishedAt": "2026-12-31T11:52:21Z",
+      "episodeDate": "2026-12-31",
+      "durationSec": 1468,
       "parts": [
         {
-          "videoId": "toRj1-cl0Kk",
-          "title": "JTB 12H DU MERCREDI 30 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1721,
-          "publishedAt": "2026-12-30T12:22:01Z"
+          "videoId": "XAzA6fe44Lo",
+          "title": "JTB 12H DU JEUDI 31 DÉCEMBRE 2026 - ÉQUINOXE TV",
+          "durationSec": 1468,
+          "publishedAt": "2026-12-31T11:52:21Z"
         }
       ]
     },
@@ -217,20 +217,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "CcrDnFtdMKM",
-      "thumbnail": "https://i.ytimg.com/vi/CcrDnFtdMKM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/CcrDnFtdMKM?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=CcrDnFtdMKM",
-      "videoTitle": "PIDGIN NEWS WEDNESDAY DECEMBER 30, 2026 - EQUINOXE TV",
-      "publishedAt": "2026-12-30T13:22:01Z",
-      "episodeDate": "2026-12-30",
-      "durationSec": 1704,
+      "videoId": "CoeYtG7Aghg",
+      "thumbnail": "https://i.ytimg.com/vi/CoeYtG7Aghg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CoeYtG7Aghg?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=CoeYtG7Aghg",
+      "videoTitle": "PIDGIN NEWS THURSDAY DECEMBER 31, 2026 - EQUINOXE TV",
+      "publishedAt": "2026-12-31T12:52:21Z",
+      "episodeDate": "2026-12-31",
+      "durationSec": 1744,
       "parts": [
         {
-          "videoId": "CcrDnFtdMKM",
-          "title": "PIDGIN NEWS WEDNESDAY DECEMBER 30, 2026 - EQUINOXE TV",
-          "durationSec": 1704,
-          "publishedAt": "2026-12-30T13:22:01Z"
+          "videoId": "CoeYtG7Aghg",
+          "title": "PIDGIN NEWS THURSDAY DECEMBER 31, 2026 - EQUINOXE TV",
+          "durationSec": 1744,
+          "publishedAt": "2026-12-31T12:52:21Z"
         }
       ]
     },
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H00 DU 30 DECEMBRE 2026",
       "publishedAt": "2026-12-30T20:17:09Z",
       "episodeDate": "2026-12-30",
-      "durationSec": 3834,
+      "durationSec": 3719,
       "parts": [
         {
           "videoId": "taMtPsjhSVY",
           "title": "LE 20H00 DU 30 DECEMBRE 2026",
-          "durationSec": 3834,
+          "durationSec": 3719,
           "publishedAt": "2026-12-30T20:17:09Z"
         }
       ]
