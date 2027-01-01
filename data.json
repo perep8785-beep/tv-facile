@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T12:04:43Z",
-  "checkedAt": "2027-01-01T12:04:43Z",
+  "generatedAt": "2027-01-01T19:48:25Z",
+  "checkedAt": "2027-01-01T19:48:25Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -347,20 +347,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "taMtPsjhSVY",
-      "thumbnail": "https://i.ytimg.com/vi/taMtPsjhSVY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/taMtPsjhSVY?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=taMtPsjhSVY",
-      "videoTitle": "LE 20H00 DU 30 DECEMBRE 2026",
-      "publishedAt": "2026-12-30T20:17:09Z",
-      "episodeDate": "2026-12-30",
-      "durationSec": 3719,
+      "videoId": "pkJmMhpAneE",
+      "thumbnail": "https://i.ytimg.com/vi/pkJmMhpAneE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/pkJmMhpAneE?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=pkJmMhpAneE",
+      "videoTitle": "LE 20H DU 1er JANVIER 2026",
+      "publishedAt": "2027-01-01T19:33:25Z",
+      "episodeDate": "2027-01-01",
+      "durationSec": 1729,
       "parts": [
         {
-          "videoId": "taMtPsjhSVY",
-          "title": "LE 20H00 DU 30 DECEMBRE 2026",
-          "durationSec": 3719,
-          "publishedAt": "2026-12-30T20:17:09Z"
+          "videoId": "pkJmMhpAneE",
+          "title": "LE 20H DU 1er JANVIER 2026",
+          "durationSec": 1729,
+          "publishedAt": "2027-01-01T19:33:25Z"
         }
       ]
     },
