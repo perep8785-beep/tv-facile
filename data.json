@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T23:03:57Z",
-  "checkedAt": "2026-12-31T23:03:57Z",
+  "generatedAt": "2027-01-01T12:04:43Z",
+  "checkedAt": "2027-01-01T12:04:43Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "XAzA6fe44Lo",
-      "thumbnail": "https://i.ytimg.com/vi/XAzA6fe44Lo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/XAzA6fe44Lo?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=XAzA6fe44Lo",
-      "videoTitle": "JTB 12H DU JEUDI 31 DÉCEMBRE 2026 - ÉQUINOXE TV",
-      "publishedAt": "2026-12-31T11:52:21Z",
-      "episodeDate": "2026-12-31",
-      "durationSec": 1468,
+      "videoId": "C9YtMyRM9pk",
+      "thumbnail": "https://i.ytimg.com/vi/C9YtMyRM9pk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/C9YtMyRM9pk?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=C9YtMyRM9pk",
+      "videoTitle": "JTB 12H DU VENDREDI 01 JANVIER 2027 - ÉQUINOXE TV",
+      "publishedAt": "2027-01-01T11:29:43Z",
+      "episodeDate": "2027-01-01",
+      "durationSec": 1365,
       "parts": [
         {
-          "videoId": "XAzA6fe44Lo",
-          "title": "JTB 12H DU JEUDI 31 DÉCEMBRE 2026 - ÉQUINOXE TV",
-          "durationSec": 1468,
-          "publishedAt": "2026-12-31T11:52:21Z"
+          "videoId": "C9YtMyRM9pk",
+          "title": "JTB 12H DU VENDREDI 01 JANVIER 2027 - ÉQUINOXE TV",
+          "durationSec": 1365,
+          "publishedAt": "2027-01-01T11:29:43Z"
         }
       ]
     },
