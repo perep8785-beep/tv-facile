@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T19:48:25Z",
-  "checkedAt": "2027-01-01T19:48:25Z",
+  "generatedAt": "2027-01-02T01:01:51Z",
+  "checkedAt": "2027-01-02T01:01:51Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -139,20 +139,20 @@
       "freq": "daily",
       "found": true,
       "status": "found",
-      "videoId": "C9YtMyRM9pk",
-      "thumbnail": "https://i.ytimg.com/vi/C9YtMyRM9pk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/C9YtMyRM9pk?rel=0&playsinline=1",
-      "watchUrl": "https://www.youtube.com/watch?v=C9YtMyRM9pk",
-      "videoTitle": "JTB 12H DU VENDREDI 01 JANVIER 2027 - ÉQUINOXE TV",
-      "publishedAt": "2027-01-01T11:29:43Z",
+      "videoId": "bK_8XwGamm4",
+      "thumbnail": "https://i.ytimg.com/vi/bK_8XwGamm4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bK_8XwGamm4?rel=0&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=bK_8XwGamm4",
+      "videoTitle": "20H BILINGUE DU VENDREDI 01 JANVIER 2027 - ÉQUINOXE TV",
+      "publishedAt": "2027-01-01T20:01:51Z",
       "episodeDate": "2027-01-01",
-      "durationSec": 1365,
+      "durationSec": 3230,
       "parts": [
         {
-          "videoId": "C9YtMyRM9pk",
-          "title": "JTB 12H DU VENDREDI 01 JANVIER 2027 - ÉQUINOXE TV",
-          "durationSec": 1365,
-          "publishedAt": "2027-01-01T11:29:43Z"
+          "videoId": "bK_8XwGamm4",
+          "title": "20H BILINGUE DU VENDREDI 01 JANVIER 2027 - ÉQUINOXE TV",
+          "durationSec": 3230,
+          "publishedAt": "2027-01-01T20:01:51Z"
         }
       ]
     },
