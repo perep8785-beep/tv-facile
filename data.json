@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T01:01:51Z",
-  "checkedAt": "2027-01-02T01:01:51Z",
+  "generatedAt": "2027-01-02T07:42:19Z",
+  "checkedAt": "2027-01-02T07:42:19Z",
   "source": "pages",
   "channels": {
     "EQUINOXE TV": {
@@ -354,12 +354,12 @@
       "videoTitle": "LE 20H DU 1er JANVIER 2026",
       "publishedAt": "2027-01-01T19:33:25Z",
       "episodeDate": "2027-01-01",
-      "durationSec": 1729,
+      "durationSec": 1740,
       "parts": [
         {
           "videoId": "pkJmMhpAneE",
           "title": "LE 20H DU 1er JANVIER 2026",
-          "durationSec": 1729,
+          "durationSec": 1740,
           "publishedAt": "2027-01-01T19:33:25Z"
         }
       ]
@@ -372,7 +372,7 @@
       "spoken": "Club d'Élites, sur Vision 4",
       "freq": "weekly",
       "found": true,
-      "status": "found",
+      "status": "preserved",
       "videoId": "pRmnMB4YT1U",
       "thumbnail": "https://i.ytimg.com/vi/pRmnMB4YT1U/hqdefault.jpg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/pRmnMB4YT1U?rel=0&playsinline=1",
